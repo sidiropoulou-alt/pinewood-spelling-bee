@@ -137,6 +137,8 @@
   if (!canSpeak) {
     document.body.classList.add("no-speech");
     [els.speakBtn, els.hintSlow].forEach((b) => { if (b) b.disabled = true; });
+    const label = document.querySelector(".prompt-label");
+    if (label) label.textContent = "Read the clue, then spell it below";
   }
 
   /* ---------- grade cards ---------- */
@@ -233,6 +235,18 @@
     [els.hintPos, els.hintReveal, els.hintSlow].forEach((b) => b.classList.remove("is-on"));
   }
 
+  // No speech engine: keep the desk usable by showing the clue straight away.
+  function showSilentClues(w) {
+    hideHints();
+    els.hintBox.dataset.kind = "def";
+    els.hintBox.innerHTML =
+      '<span class="hint-k">Definition · ' + escapeHtml(w.pos) + "</span>" + escapeHtml(w.def) +
+      '<div style="height:.55rem"></div><span class="hint-k">In a sentence</span><em>' + escapeHtml(w.sentence) + "</em>";
+    els.hintBox.classList.add("is-open");
+    els.hintDef.setAttribute("aria-expanded", "true");
+    els.hintSentence.setAttribute("aria-expanded", "true");
+  }
+
   function renderCard() {
     state.revealed = false;
     clearFeedback();
@@ -252,6 +266,7 @@
     updateProgress();
     els.answer.value = "";
     els.answer.readOnly = false;
+    if (!canSpeak) showSilentClues(state.current);
     els.checkBtn.disabled = false;
     updateSessionUI();
   }
