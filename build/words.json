@@ -1,0 +1,4122 @@
+{
+ "1": {
+  "core": [
+   {
+    "word": "cat",
+    "pos": "noun",
+    "def": "A small furry animal often kept as a pet.",
+    "sentence": "\u201cOur cat sleeps in a sunny spot by the window.\u201d"
+   },
+   {
+    "word": "dog",
+    "pos": "noun",
+    "def": "An animal with four legs that barks and is often kept as a pet.",
+    "sentence": "\u201cThe dog wagged its tail when I came home.\u201d"
+   },
+   {
+    "word": "sun",
+    "pos": "noun",
+    "def": "The bright star in the sky that gives us light and heat.",
+    "sentence": "\u201cThe sun is shining on the playground today.\u201d"
+   },
+   {
+    "word": "hat",
+    "pos": "noun",
+    "def": "Something you wear on your head.",
+    "sentence": "\u201cGrandpa wears a hat when he walks to the market.\u201d"
+   },
+   {
+    "word": "map",
+    "pos": "noun",
+    "def": "A drawing that shows where places are.",
+    "sentence": "\u201cWe used a map to find the museum.\u201d"
+   },
+   {
+    "word": "bed",
+    "pos": "noun",
+    "def": "A piece of furniture you sleep on.",
+    "sentence": "\u201cI make my bed every morning.\u201d"
+   },
+   {
+    "word": "red",
+    "pos": "adjective",
+    "def": "The color of a ripe tomato.",
+    "sentence": "\u201cShe has a shiny red backpack.\u201d"
+   },
+   {
+    "word": "pig",
+    "pos": "noun",
+    "def": "A pink farm animal with a curly tail.",
+    "sentence": "\u201cThe pig rolled happily in the mud.\u201d"
+   },
+   {
+    "word": "sit",
+    "pos": "verb",
+    "def": "To rest on a chair or on the floor.",
+    "sentence": "\u201cPlease sit next to your partner.\u201d"
+   },
+   {
+    "word": "top",
+    "pos": "noun",
+    "def": "The highest part of something.",
+    "sentence": "\u201cThe bird landed on the top of the tree.\u201d"
+   },
+   {
+    "word": "cup",
+    "pos": "noun",
+    "def": "A small container you drink from.",
+    "sentence": "\u201cHe drank a cup of warm milk.\u201d"
+   },
+   {
+    "word": "run",
+    "pos": "verb",
+    "def": "To move quickly on your feet.",
+    "sentence": "\u201cWe run around the yard at recess.\u201d"
+   },
+   {
+    "word": "fan",
+    "pos": "noun",
+    "def": "A machine that blows air to keep you cool.",
+    "sentence": "\u201cThe fan helps us stay cool in summer.\u201d"
+   },
+   {
+    "word": "jam",
+    "pos": "noun",
+    "def": "A sweet spread made from fruit and sugar.",
+    "sentence": "\u201cI like strawberry jam on my toast.\u201d"
+   },
+   {
+    "word": "net",
+    "pos": "noun",
+    "def": "Material with holes, used to catch things.",
+    "sentence": "\u201cThe fisherman pulled his net out of the sea.\u201d"
+   },
+   {
+    "word": "wet",
+    "pos": "adjective",
+    "def": "Covered with water.",
+    "sentence": "\u201cMy shoes got wet in the rain.\u201d"
+   },
+   {
+    "word": "hop",
+    "pos": "verb",
+    "def": "To jump on one foot or with both feet together.",
+    "sentence": "\u201cThe bunny can hop across the grass.\u201d"
+   },
+   {
+    "word": "mud",
+    "pos": "noun",
+    "def": "Soft, wet dirt.",
+    "sentence": "\u201cMy boots were covered in mud.\u201d"
+   },
+   {
+    "word": "bus",
+    "pos": "noun",
+    "def": "A large vehicle that carries many people.",
+    "sentence": "\u201cWe ride the bus to school.\u201d"
+   },
+   {
+    "word": "fox",
+    "pos": "noun",
+    "def": "A wild animal with red fur and a bushy tail.",
+    "sentence": "\u201cA fox ran quickly into the woods.\u201d"
+   },
+   {
+    "word": "big",
+    "pos": "adjective",
+    "def": "Large in size.",
+    "sentence": "\u201cAn elephant is a very big animal.\u201d"
+   },
+   {
+    "word": "hen",
+    "pos": "noun",
+    "def": "A female chicken.",
+    "sentence": "\u201cThe hen laid an egg this morning.\u201d"
+   },
+   {
+    "word": "lip",
+    "pos": "noun",
+    "def": "One of the two soft edges of your mouth.",
+    "sentence": "\u201cShe put balm on her dry lip.\u201d"
+   },
+   {
+    "word": "mop",
+    "pos": "noun",
+    "def": "A tool with a long handle used to clean floors.",
+    "sentence": "\u201cDad used a mop to clean up the spilled juice.\u201d"
+   },
+   {
+    "word": "nut",
+    "pos": "noun",
+    "def": "A hard seed that grows inside a shell.",
+    "sentence": "\u201cThe squirrel hid a nut under a leaf.\u201d"
+   },
+   {
+    "word": "pen",
+    "pos": "noun",
+    "def": "A tool used for writing with ink.",
+    "sentence": "\u201cMay I borrow your blue pen?\u201d"
+   },
+   {
+    "word": "rug",
+    "pos": "noun",
+    "def": "A thick cloth that covers part of a floor.",
+    "sentence": "\u201cWe sat on the rug for story time.\u201d"
+   },
+   {
+    "word": "ten",
+    "pos": "noun",
+    "def": "The number that comes after nine.",
+    "sentence": "\u201cI can count to ten in two languages.\u201d"
+   },
+   {
+    "word": "van",
+    "pos": "noun",
+    "def": "A vehicle bigger than a car, used to carry people or things.",
+    "sentence": "\u201cThe team rode to the game in a van.\u201d"
+   },
+   {
+    "word": "web",
+    "pos": "noun",
+    "def": "A net of thin threads made by a spider.",
+    "sentence": "\u201cA spider spun a web in the corner.\u201d"
+   },
+   {
+    "word": "yes",
+    "pos": "adverb",
+    "def": "A word that means you agree.",
+    "sentence": "\u201cShe said yes when I asked her to play.\u201d"
+   },
+   {
+    "word": "box",
+    "pos": "noun",
+    "def": "A container with flat sides.",
+    "sentence": "\u201cWe packed the toys in a box.\u201d"
+   },
+   {
+    "word": "fish",
+    "pos": "noun",
+    "def": "An animal that lives and swims in water.",
+    "sentence": "\u201cA little orange fish swims in our tank.\u201d"
+   },
+   {
+    "word": "ship",
+    "pos": "noun",
+    "def": "A large boat that sails on the sea.",
+    "sentence": "\u201cThe ship left the port at sunrise.\u201d"
+   },
+   {
+    "word": "frog",
+    "pos": "noun",
+    "def": "A small green animal that jumps and lives near water.",
+    "sentence": "\u201cThe frog jumped into the pond.\u201d"
+   },
+   {
+    "word": "duck",
+    "pos": "noun",
+    "def": "A water bird with a flat beak.",
+    "sentence": "\u201cA duck swam across the lake.\u201d"
+   },
+   {
+    "word": "milk",
+    "pos": "noun",
+    "def": "A white drink that comes from cows and other animals.",
+    "sentence": "\u201cI pour milk on my cereal.\u201d"
+   },
+   {
+    "word": "nest",
+    "pos": "noun",
+    "def": "A home that birds build for their eggs.",
+    "sentence": "\u201cThere are three eggs in the nest.\u201d"
+   },
+   {
+    "word": "hand",
+    "pos": "noun",
+    "def": "The part of your body at the end of your arm.",
+    "sentence": "\u201cRaise your hand if you know the answer.\u201d"
+   },
+   {
+    "word": "jump",
+    "pos": "verb",
+    "def": "To push yourself up into the air with your legs.",
+    "sentence": "\u201cCan you jump over the puddle?\u201d"
+   },
+   {
+    "word": "lamp",
+    "pos": "noun",
+    "def": "Something that gives light in a room.",
+    "sentence": "\u201cI read with the lamp on.\u201d"
+   },
+   {
+    "word": "tree",
+    "pos": "noun",
+    "def": "A tall plant with a trunk, branches, and leaves.",
+    "sentence": "\u201cWe had a picnic under a big tree.\u201d"
+   },
+   {
+    "word": "book",
+    "pos": "noun",
+    "def": "Pages with words or pictures bound together.",
+    "sentence": "\u201cMy favorite book is about a brave dragon.\u201d"
+   },
+   {
+    "word": "moon",
+    "pos": "noun",
+    "def": "The round object that shines in the night sky.",
+    "sentence": "\u201cThe moon looked big and bright tonight.\u201d"
+   },
+   {
+    "word": "rain",
+    "pos": "noun",
+    "def": "Water that falls from clouds.",
+    "sentence": "\u201cThe rain made puddles on the street.\u201d"
+   },
+   {
+    "word": "play",
+    "pos": "verb",
+    "def": "To have fun with games or toys.",
+    "sentence": "\u201cLet's play tag after lunch.\u201d"
+   },
+   {
+    "word": "cake",
+    "pos": "noun",
+    "def": "A sweet baked food, often eaten at parties.",
+    "sentence": "\u201cWe had chocolate cake for my birthday.\u201d"
+   },
+   {
+    "word": "bike",
+    "pos": "noun",
+    "def": "A vehicle with two wheels that you pedal.",
+    "sentence": "\u201cI rode my bike to the park.\u201d"
+   },
+   {
+    "word": "home",
+    "pos": "noun",
+    "def": "The place where you live.",
+    "sentence": "\u201cWe walked home together after school.\u201d"
+   },
+   {
+    "word": "kite",
+    "pos": "noun",
+    "def": "A toy that flies in the wind on a long string.",
+    "sentence": "\u201cMy kite flew high above the beach.\u201d"
+   },
+   {
+    "word": "rose",
+    "pos": "noun",
+    "def": "A flower with a sweet smell and thorns on its stem.",
+    "sentence": "\u201cMom planted a pink rose in the garden.\u201d"
+   },
+   {
+    "word": "boat",
+    "pos": "noun",
+    "def": "A small vehicle that floats on water.",
+    "sentence": "\u201cWe rowed the boat across the lake.\u201d"
+   },
+   {
+    "word": "blue",
+    "pos": "adjective",
+    "def": "The color of a clear sky.",
+    "sentence": "\u201cThe sea looks blue today.\u201d"
+   },
+   {
+    "word": "green",
+    "pos": "adjective",
+    "def": "The color of grass and leaves.",
+    "sentence": "\u201cFrogs are often green.\u201d"
+   },
+   {
+    "word": "star",
+    "pos": "noun",
+    "def": "A tiny point of light in the night sky.",
+    "sentence": "\u201cI made a wish on the first star.\u201d"
+   },
+   {
+    "word": "car",
+    "pos": "noun",
+    "def": "A vehicle with four wheels that people drive.",
+    "sentence": "\u201cOur car is parked outside.\u201d"
+   },
+   {
+    "word": "ball",
+    "pos": "noun",
+    "def": "A round object used in games.",
+    "sentence": "\u201cHe kicked the ball into the goal.\u201d"
+   },
+   {
+    "word": "tall",
+    "pos": "adjective",
+    "def": "Higher than usual from top to bottom.",
+    "sentence": "\u201cMy brother is very tall.\u201d"
+   },
+   {
+    "word": "bell",
+    "pos": "noun",
+    "def": "A metal object that rings.",
+    "sentence": "\u201cThe school bell rings at eight o'clock.\u201d"
+   },
+   {
+    "word": "sing",
+    "pos": "verb",
+    "def": "To make music with your voice.",
+    "sentence": "\u201cWe sing a song every morning.\u201d"
+   },
+   {
+    "word": "king",
+    "pos": "noun",
+    "def": "A man who rules a country.",
+    "sentence": "\u201cThe king wore a golden crown.\u201d"
+   },
+   {
+    "word": "chin",
+    "pos": "noun",
+    "def": "The part of your face below your mouth.",
+    "sentence": "\u201cHe rested his chin on his hand.\u201d"
+   },
+   {
+    "word": "shop",
+    "pos": "noun",
+    "def": "A place where you buy things.",
+    "sentence": "\u201cWe bought bread at the shop.\u201d"
+   },
+   {
+    "word": "bath",
+    "pos": "noun",
+    "def": "Washing your body in a tub of water.",
+    "sentence": "\u201cThe baby splashed in the bath.\u201d"
+   },
+   {
+    "word": "seed",
+    "pos": "noun",
+    "def": "The small part of a plant that grows into a new plant.",
+    "sentence": "\u201cI planted a sunflower seed.\u201d"
+   },
+   {
+    "word": "feet",
+    "pos": "noun",
+    "def": "The parts of your body at the ends of your legs; more than one foot.",
+    "sentence": "\u201cMy feet are cold without socks.\u201d"
+   },
+   {
+    "word": "like",
+    "pos": "verb",
+    "def": "To enjoy something.",
+    "sentence": "\u201cI like reading with my friends.\u201d"
+   },
+   {
+    "word": "make",
+    "pos": "verb",
+    "def": "To build or create something.",
+    "sentence": "\u201cLet's make a card for Grandma.\u201d"
+   },
+   {
+    "word": "ride",
+    "pos": "verb",
+    "def": "To sit on and move with a horse, bike, or vehicle.",
+    "sentence": "\u201cCan I ride the pony?\u201d"
+   },
+   {
+    "word": "snow",
+    "pos": "noun",
+    "def": "Soft, white flakes of frozen water that fall from the sky.",
+    "sentence": "\u201cThe mountains were covered with snow.\u201d"
+   },
+   {
+    "word": "cold",
+    "pos": "adjective",
+    "def": "Having a low temperature; not warm.",
+    "sentence": "\u201cPut on your coat because it is cold outside.\u201d"
+   },
+   {
+    "word": "fast",
+    "pos": "adjective",
+    "def": "Moving very quickly.",
+    "sentence": "\u201cThe cheetah is a fast runner.\u201d"
+   },
+   {
+    "word": "help",
+    "pos": "verb",
+    "def": "To make something easier for someone.",
+    "sentence": "\u201cI help my dad set the table.\u201d"
+   },
+   {
+    "word": "look",
+    "pos": "verb",
+    "def": "To use your eyes to see.",
+    "sentence": "\u201cLook at the rainbow in the sky!\u201d"
+   },
+   {
+    "word": "have",
+    "pos": "verb",
+    "def": "To own or hold something.",
+    "sentence": "\u201cI have two pencils in my bag.\u201d"
+   },
+   {
+    "word": "said",
+    "pos": "verb",
+    "def": "Spoke words; the past of say.",
+    "sentence": "\u201cThe teacher said we did a great job.\u201d"
+   },
+   {
+    "word": "they",
+    "pos": "pronoun",
+    "def": "A word for more than one person or thing.",
+    "sentence": "\u201cThey are going to the zoo today.\u201d"
+   },
+   {
+    "word": "come",
+    "pos": "verb",
+    "def": "To move toward someone or something.",
+    "sentence": "\u201cPlease come to my party.\u201d"
+   },
+   {
+    "word": "good",
+    "pos": "adjective",
+    "def": "Nice, kind, or done well.",
+    "sentence": "\u201cYou did a good job on your drawing.\u201d"
+   },
+   {
+    "word": "white",
+    "pos": "adjective",
+    "def": "The color of milk or snow.",
+    "sentence": "\u201cThe cat has a white nose.\u201d"
+   }
+  ],
+  "challenge": [
+   {
+    "word": "apple",
+    "pos": "noun",
+    "def": "A round fruit with red, green, or yellow skin.",
+    "sentence": "\u201cI eat an apple with my lunch.\u201d"
+   },
+   {
+    "word": "happy",
+    "pos": "adjective",
+    "def": "Feeling glad and full of joy.",
+    "sentence": "\u201cThe puppy looks happy to see us.\u201d"
+   },
+   {
+    "word": "rabbit",
+    "pos": "noun",
+    "def": "A small animal with long ears and soft fur.",
+    "sentence": "\u201cThe rabbit nibbled a carrot.\u201d"
+   },
+   {
+    "word": "yellow",
+    "pos": "adjective",
+    "def": "The color of a lemon or the sun.",
+    "sentence": "\u201cShe wore a yellow raincoat.\u201d"
+   },
+   {
+    "word": "sister",
+    "pos": "noun",
+    "def": "A girl who has the same parents as you.",
+    "sentence": "\u201cMy sister helps me with my homework.\u201d"
+   },
+   {
+    "word": "brother",
+    "pos": "noun",
+    "def": "A boy who has the same parents as you.",
+    "sentence": "\u201cMy brother and I built a fort.\u201d"
+   },
+   {
+    "word": "little",
+    "pos": "adjective",
+    "def": "Small in size.",
+    "sentence": "\u201cA little mouse ran under the door.\u201d"
+   },
+   {
+    "word": "water",
+    "pos": "noun",
+    "def": "The clear liquid that we drink and that fills seas and rivers.",
+    "sentence": "\u201cDrink water when you are thirsty.\u201d"
+   },
+   {
+    "word": "garden",
+    "pos": "noun",
+    "def": "A place where flowers, fruit, or vegetables are grown.",
+    "sentence": "\u201cWe picked tomatoes from the garden.\u201d"
+   },
+   {
+    "word": "purple",
+    "pos": "adjective",
+    "def": "A color made by mixing red and blue.",
+    "sentence": "\u201cGrapes can be purple or green.\u201d"
+   },
+   {
+    "word": "friend",
+    "pos": "noun",
+    "def": "A person you like and enjoy spending time with.",
+    "sentence": "\u201cMy friend shared her crayons with me.\u201d"
+   },
+   {
+    "word": "school",
+    "pos": "noun",
+    "def": "A place where children go to learn.",
+    "sentence": "\u201cOur school has a big library.\u201d"
+   },
+   {
+    "word": "mother",
+    "pos": "noun",
+    "def": "A female parent.",
+    "sentence": "\u201cMy mother reads me a story at night.\u201d"
+   },
+   {
+    "word": "father",
+    "pos": "noun",
+    "def": "A male parent.",
+    "sentence": "\u201cMy father taught me how to swim.\u201d"
+   },
+   {
+    "word": "flower",
+    "pos": "noun",
+    "def": "The colorful part of a plant that blooms.",
+    "sentence": "\u201cA bee landed on the flower.\u201d"
+   },
+   {
+    "word": "puppy",
+    "pos": "noun",
+    "def": "A young dog.",
+    "sentence": "\u201cThe puppy chased its own tail.\u201d"
+   },
+   {
+    "word": "kitten",
+    "pos": "noun",
+    "def": "A young cat.",
+    "sentence": "\u201cThe kitten played with a ball of yarn.\u201d"
+   },
+   {
+    "word": "window",
+    "pos": "noun",
+    "def": "An opening in a wall with glass that lets in light.",
+    "sentence": "\u201cI looked out the window at the rain.\u201d"
+   },
+   {
+    "word": "orange",
+    "pos": "noun",
+    "def": "A round, juicy fruit with a thick skin; also a color.",
+    "sentence": "\u201cI peeled an orange for a snack.\u201d"
+   },
+   {
+    "word": "people",
+    "pos": "noun",
+    "def": "More than one person.",
+    "sentence": "\u201cMany people came to the school play.\u201d"
+   },
+   {
+    "word": "under",
+    "pos": "preposition",
+    "def": "Below something.",
+    "sentence": "\u201cThe ball rolled under the bench.\u201d"
+   },
+   {
+    "word": "after",
+    "pos": "preposition",
+    "def": "Later than something.",
+    "sentence": "\u201cWe have art after lunch.\u201d"
+   },
+   {
+    "word": "again",
+    "pos": "adverb",
+    "def": "One more time.",
+    "sentence": "\u201cCan you read that story again?\u201d"
+   },
+   {
+    "word": "house",
+    "pos": "noun",
+    "def": "A building where people live.",
+    "sentence": "\u201cTheir house has a red door.\u201d"
+   },
+   {
+    "word": "light",
+    "pos": "noun",
+    "def": "Brightness that lets us see.",
+    "sentence": "\u201cPlease turn on the light.\u201d"
+   },
+   {
+    "word": "night",
+    "pos": "noun",
+    "def": "The time when it is dark outside.",
+    "sentence": "\u201cOwls hunt at night.\u201d"
+   },
+   {
+    "word": "cloud",
+    "pos": "noun",
+    "def": "A white or gray shape in the sky made of tiny drops of water.",
+    "sentence": "\u201cThat cloud looks like a sheep.\u201d"
+   },
+   {
+    "word": "smile",
+    "pos": "verb",
+    "def": "To turn up the corners of your mouth to show you are happy.",
+    "sentence": "\u201cSmile for the class picture!\u201d"
+   },
+   {
+    "word": "train",
+    "pos": "noun",
+    "def": "A line of cars pulled along a track.",
+    "sentence": "\u201cWe took the train to the city.\u201d"
+   },
+   {
+    "word": "turtle",
+    "pos": "noun",
+    "def": "A slow animal with a hard shell.",
+    "sentence": "\u201cThe turtle hid inside its shell.\u201d"
+   }
+  ]
+ },
+ "2": {
+  "core": [
+   {
+    "word": "beach",
+    "pos": "noun",
+    "def": "Land covered with sand next to the sea.",
+    "sentence": "\u201cWe built a sandcastle on the beach.\u201d"
+   },
+   {
+    "word": "chair",
+    "pos": "noun",
+    "def": "A seat with a back for one person.",
+    "sentence": "\u201cPush in your chair when you leave.\u201d"
+   },
+   {
+    "word": "cheese",
+    "pos": "noun",
+    "def": "A food made from milk.",
+    "sentence": "\u201cI had bread and cheese for lunch.\u201d"
+   },
+   {
+    "word": "clock",
+    "pos": "noun",
+    "def": "A machine that shows the time.",
+    "sentence": "\u201cThe clock on the wall says three o'clock.\u201d"
+   },
+   {
+    "word": "dress",
+    "pos": "noun",
+    "def": "A piece of clothing that is a top and skirt in one.",
+    "sentence": "\u201cShe wore a green dress to the party.\u201d"
+   },
+   {
+    "word": "drink",
+    "pos": "verb",
+    "def": "To swallow a liquid.",
+    "sentence": "\u201cDrink your juice before it gets warm.\u201d"
+   },
+   {
+    "word": "float",
+    "pos": "verb",
+    "def": "To stay on top of water or in the air.",
+    "sentence": "\u201cA leaf will float on the water.\u201d"
+   },
+   {
+    "word": "grass",
+    "pos": "noun",
+    "def": "A green plant that covers lawns and fields.",
+    "sentence": "\u201cThe grass is wet in the morning.\u201d"
+   },
+   {
+    "word": "sleep",
+    "pos": "verb",
+    "def": "To rest with your eyes closed.",
+    "sentence": "\u201cBabies sleep for many hours a day.\u201d"
+   },
+   {
+    "word": "storm",
+    "pos": "noun",
+    "def": "Strong wind with rain, snow, or thunder.",
+    "sentence": "\u201cThe storm knocked down a branch.\u201d"
+   },
+   {
+    "word": "bread",
+    "pos": "noun",
+    "def": "A food made from flour and baked in an oven.",
+    "sentence": "\u201cThe baker sells fresh bread.\u201d"
+   },
+   {
+    "word": "brush",
+    "pos": "noun",
+    "def": "A tool with bristles used for hair, teeth, or painting.",
+    "sentence": "\u201cI use a brush to paint the sky.\u201d"
+   },
+   {
+    "word": "crown",
+    "pos": "noun",
+    "def": "A ring of gold or jewels worn by a king or queen.",
+    "sentence": "\u201cThe queen's crown sparkled.\u201d"
+   },
+   {
+    "word": "trunk",
+    "pos": "noun",
+    "def": "The thick main stem of a tree; also an elephant's long nose.",
+    "sentence": "\u201cThe elephant lifted water with its trunk.\u201d"
+   },
+   {
+    "word": "grape",
+    "pos": "noun",
+    "def": "A small, round, juicy fruit that grows in bunches.",
+    "sentence": "\u201cHe popped a grape into his mouth.\u201d"
+   },
+   {
+    "word": "shell",
+    "pos": "noun",
+    "def": "The hard outer covering of some animals or eggs.",
+    "sentence": "\u201cI found a pretty shell by the sea.\u201d"
+   },
+   {
+    "word": "sheep",
+    "pos": "noun",
+    "def": "A farm animal with thick, woolly fur.",
+    "sentence": "\u201cThe sheep ate grass on the hill.\u201d"
+   },
+   {
+    "word": "thumb",
+    "pos": "noun",
+    "def": "The short, thick finger on the side of your hand.",
+    "sentence": "\u201cGive me a thumbs-up if you agree.\u201d"
+   },
+   {
+    "word": "wheel",
+    "pos": "noun",
+    "def": "A round object that turns to help things move.",
+    "sentence": "\u201cMy bike has a flat wheel.\u201d"
+   },
+   {
+    "word": "whale",
+    "pos": "noun",
+    "def": "A very large animal that lives in the ocean.",
+    "sentence": "\u201cWe saw a whale spray water into the air.\u201d"
+   },
+   {
+    "word": "queen",
+    "pos": "noun",
+    "def": "A woman who rules a country.",
+    "sentence": "\u201cThe queen waved to the crowd.\u201d"
+   },
+   {
+    "word": "stamp",
+    "pos": "noun",
+    "def": "A small sticker you put on a letter to mail it.",
+    "sentence": "\u201cPut a stamp on the envelope.\u201d"
+   },
+   {
+    "word": "plant",
+    "pos": "noun",
+    "def": "A living thing that grows in soil and has leaves.",
+    "sentence": "\u201cWater the plant every Monday.\u201d"
+   },
+   {
+    "word": "spoon",
+    "pos": "noun",
+    "def": "A tool with a small bowl at one end, used for eating.",
+    "sentence": "\u201cI ate my soup with a spoon.\u201d"
+   },
+   {
+    "word": "swing",
+    "pos": "noun",
+    "def": "A seat hanging from ropes or chains that moves back and forth.",
+    "sentence": "\u201cShe went high on the swing.\u201d"
+   },
+   {
+    "word": "skirt",
+    "pos": "noun",
+    "def": "Clothing that hangs from the waist.",
+    "sentence": "\u201cHer skirt twirled when she danced.\u201d"
+   },
+   {
+    "word": "nurse",
+    "pos": "noun",
+    "def": "A person who takes care of sick or hurt people.",
+    "sentence": "\u201cThe school nurse put a bandage on my knee.\u201d"
+   },
+   {
+    "word": "horse",
+    "pos": "noun",
+    "def": "A large animal that people can ride.",
+    "sentence": "\u201cThe horse galloped across the field.\u201d"
+   },
+   {
+    "word": "shirt",
+    "pos": "noun",
+    "def": "Clothing worn on the top part of the body.",
+    "sentence": "\u201cHe spilled paint on his shirt.\u201d"
+   },
+   {
+    "word": "bird",
+    "pos": "noun",
+    "def": "An animal with feathers and wings.",
+    "sentence": "\u201cA bird is singing outside my window.\u201d"
+   },
+   {
+    "word": "corn",
+    "pos": "noun",
+    "def": "A tall plant with yellow seeds that we eat.",
+    "sentence": "\u201cWe ate corn on the cob at dinner.\u201d"
+   },
+   {
+    "word": "farm",
+    "pos": "noun",
+    "def": "Land where crops are grown and animals are raised.",
+    "sentence": "\u201cMy uncle has goats on his farm.\u201d"
+   },
+   {
+    "word": "park",
+    "pos": "noun",
+    "def": "A public place with grass and trees where people play.",
+    "sentence": "\u201cLet's meet at the park on Saturday.\u201d"
+   },
+   {
+    "word": "dark",
+    "pos": "adjective",
+    "def": "Having little or no light.",
+    "sentence": "\u201cIt gets dark early in winter.\u201d"
+   },
+   {
+    "word": "hurt",
+    "pos": "verb",
+    "def": "To cause pain.",
+    "sentence": "\u201cI hurt my knee when I fell.\u201d"
+   },
+   {
+    "word": "girl",
+    "pos": "noun",
+    "def": "A female child.",
+    "sentence": "\u201cThe girl won the race.\u201d"
+   },
+   {
+    "word": "first",
+    "pos": "adjective",
+    "def": "Coming before all others.",
+    "sentence": "\u201cHe was first in line for lunch.\u201d"
+   },
+   {
+    "word": "rainbow",
+    "pos": "noun",
+    "def": "An arc of colors in the sky after rain.",
+    "sentence": "\u201cWe saw a rainbow after the storm.\u201d"
+   },
+   {
+    "word": "sunny",
+    "pos": "adjective",
+    "def": "Full of sunshine.",
+    "sentence": "\u201cIt was a sunny day at the beach.\u201d"
+   },
+   {
+    "word": "funny",
+    "pos": "adjective",
+    "def": "Making you laugh.",
+    "sentence": "\u201cHe told a funny joke.\u201d"
+   },
+   {
+    "word": "baby",
+    "pos": "noun",
+    "def": "A very young child.",
+    "sentence": "\u201cThe baby giggled at the puppy.\u201d"
+   },
+   {
+    "word": "candy",
+    "pos": "noun",
+    "def": "A sweet food made with sugar.",
+    "sentence": "\u201cWe got candy at the fair.\u201d"
+   },
+   {
+    "word": "penny",
+    "pos": "noun",
+    "def": "A coin worth one cent.",
+    "sentence": "\u201cI found a shiny penny on the sidewalk.\u201d"
+   },
+   {
+    "word": "berry",
+    "pos": "noun",
+    "def": "A small, juicy fruit with seeds.",
+    "sentence": "\u201cThis berry is very sweet.\u201d"
+   },
+   {
+    "word": "bunny",
+    "pos": "noun",
+    "def": "A young or small rabbit.",
+    "sentence": "\u201cThe bunny hid behind the bush.\u201d"
+   },
+   {
+    "word": "table",
+    "pos": "noun",
+    "def": "Furniture with a flat top and legs.",
+    "sentence": "\u201cPut your books on the table.\u201d"
+   },
+   {
+    "word": "jacket",
+    "pos": "noun",
+    "def": "A short coat.",
+    "sentence": "\u201cZip up your jacket before you go outside.\u201d"
+   },
+   {
+    "word": "basket",
+    "pos": "noun",
+    "def": "A container made of woven material.",
+    "sentence": "\u201cWe carried apples in a basket.\u201d"
+   },
+   {
+    "word": "pocket",
+    "pos": "noun",
+    "def": "A small pouch sewn into clothing.",
+    "sentence": "\u201cI keep a tissue in my pocket.\u201d"
+   },
+   {
+    "word": "picnic",
+    "pos": "noun",
+    "def": "A meal eaten outdoors.",
+    "sentence": "\u201cWe had a picnic by the river.\u201d"
+   },
+   {
+    "word": "summer",
+    "pos": "noun",
+    "def": "The warmest season of the year.",
+    "sentence": "\u201cWe swim in the sea every summer.\u201d"
+   },
+   {
+    "word": "winter",
+    "pos": "noun",
+    "def": "The coldest season of the year.",
+    "sentence": "\u201cIn winter we drink hot chocolate.\u201d"
+   },
+   {
+    "word": "spring",
+    "pos": "noun",
+    "def": "The season after winter when flowers bloom.",
+    "sentence": "\u201cBirds build nests in spring.\u201d"
+   },
+   {
+    "word": "animal",
+    "pos": "noun",
+    "def": "A living thing that can move and breathe.",
+    "sentence": "\u201cThe giraffe is my favorite animal.\u201d"
+   },
+   {
+    "word": "number",
+    "pos": "noun",
+    "def": "A word or symbol that tells how many.",
+    "sentence": "\u201cSeven is my lucky number.\u201d"
+   },
+   {
+    "word": "letter",
+    "pos": "noun",
+    "def": "A symbol for a sound in the alphabet; also a written message.",
+    "sentence": "\u201cB is the second letter of the alphabet.\u201d"
+   },
+   {
+    "word": "paper",
+    "pos": "noun",
+    "def": "Thin material used for writing, drawing, or wrapping.",
+    "sentence": "\u201cDraw a picture on this paper.\u201d"
+   },
+   {
+    "word": "pencil",
+    "pos": "noun",
+    "def": "A writing tool with lead inside wood.",
+    "sentence": "\u201cSharpen your pencil before the test.\u201d"
+   },
+   {
+    "word": "dinner",
+    "pos": "noun",
+    "def": "The main meal of the day, usually eaten in the evening.",
+    "sentence": "\u201cWe have dinner at seven o'clock.\u201d"
+   },
+   {
+    "word": "cookie",
+    "pos": "noun",
+    "def": "A small, sweet, flat baked treat.",
+    "sentence": "\u201cGrandma baked a cookie for each of us.\u201d"
+   },
+   {
+    "word": "story",
+    "pos": "noun",
+    "def": "A telling of events, real or made up.",
+    "sentence": "\u201cThe teacher read us a story about pirates.\u201d"
+   },
+   {
+    "word": "money",
+    "pos": "noun",
+    "def": "Coins and paper bills used to buy things.",
+    "sentence": "\u201cI saved my money in a jar.\u201d"
+   },
+   {
+    "word": "monkey",
+    "pos": "noun",
+    "def": "A playful animal with a long tail that climbs trees.",
+    "sentence": "\u201cThe monkey swung from branch to branch.\u201d"
+   },
+   {
+    "word": "tiger",
+    "pos": "noun",
+    "def": "A large wild cat with orange fur and black stripes.",
+    "sentence": "\u201cThe tiger rested in the shade.\u201d"
+   },
+   {
+    "word": "zebra",
+    "pos": "noun",
+    "def": "An animal like a horse with black and white stripes.",
+    "sentence": "\u201cNo two zebra stripes are the same.\u201d"
+   },
+   {
+    "word": "lion",
+    "pos": "noun",
+    "def": "A large wild cat; the male has a mane.",
+    "sentence": "\u201cThe lion roared loudly.\u201d"
+   },
+   {
+    "word": "helper",
+    "pos": "noun",
+    "def": "A person who helps.",
+    "sentence": "\u201cI am the class helper this week.\u201d"
+   },
+   {
+    "word": "jumped",
+    "pos": "verb",
+    "def": "Pushed up into the air; the past of jump.",
+    "sentence": "\u201cThe cat jumped onto the sofa.\u201d"
+   },
+   {
+    "word": "running",
+    "pos": "verb",
+    "def": "Moving quickly on foot.",
+    "sentence": "\u201cThe children are running in the race.\u201d"
+   },
+   {
+    "word": "slowly",
+    "pos": "adverb",
+    "def": "In a way that is not fast.",
+    "sentence": "\u201cThe snail moved slowly across the path.\u201d"
+   },
+   {
+    "word": "because",
+    "pos": "conjunction",
+    "def": "For the reason that.",
+    "sentence": "\u201cI wore boots because it was raining.\u201d"
+   },
+   {
+    "word": "pretty",
+    "pos": "adjective",
+    "def": "Nice to look at.",
+    "sentence": "\u201cThe garden is pretty in spring.\u201d"
+   },
+   {
+    "word": "always",
+    "pos": "adverb",
+    "def": "At all times; every time.",
+    "sentence": "\u201cI always brush my teeth before bed.\u201d"
+   },
+   {
+    "word": "around",
+    "pos": "preposition",
+    "def": "On all sides of something.",
+    "sentence": "\u201cWe sat around the campfire.\u201d"
+   },
+   {
+    "word": "laugh",
+    "pos": "verb",
+    "def": "To make sounds that show you think something is funny.",
+    "sentence": "\u201cThe clown made us laugh.\u201d"
+   },
+   {
+    "word": "young",
+    "pos": "adjective",
+    "def": "Not old.",
+    "sentence": "\u201cThe young bird could not fly yet.\u201d"
+   },
+   {
+    "word": "eight",
+    "pos": "noun",
+    "def": "The number after seven.",
+    "sentence": "\u201cA spider has eight legs.\u201d"
+   },
+   {
+    "word": "knock",
+    "pos": "verb",
+    "def": "To hit a door to let someone know you are there.",
+    "sentence": "\u201cPlease knock before you come in.\u201d"
+   },
+   {
+    "word": "wrong",
+    "pos": "adjective",
+    "def": "Not correct.",
+    "sentence": "\u201cI fixed the wrong answer on my paper.\u201d"
+   },
+   {
+    "word": "giant",
+    "pos": "noun",
+    "def": "A very large person in stories.",
+    "sentence": "\u201cThe giant lived in a castle in the clouds.\u201d"
+   }
+  ],
+  "challenge": [
+   {
+    "word": "balloon",
+    "pos": "noun",
+    "def": "A rubber bag filled with air or gas.",
+    "sentence": "\u201cMy red balloon floated up to the ceiling.\u201d"
+   },
+   {
+    "word": "birthday",
+    "pos": "noun",
+    "def": "The day you were born, celebrated each year.",
+    "sentence": "\u201cMy birthday is in May.\u201d"
+   },
+   {
+    "word": "butterfly",
+    "pos": "noun",
+    "def": "An insect with large, colorful wings.",
+    "sentence": "\u201cA butterfly landed on my hand.\u201d"
+   },
+   {
+    "word": "dinosaur",
+    "pos": "noun",
+    "def": "A reptile that lived millions of years ago.",
+    "sentence": "\u201cWe saw a dinosaur skeleton at the museum.\u201d"
+   },
+   {
+    "word": "elephant",
+    "pos": "noun",
+    "def": "A huge gray animal with a trunk and big ears.",
+    "sentence": "\u201cThe elephant sprayed water on its back.\u201d"
+   },
+   {
+    "word": "kitchen",
+    "pos": "noun",
+    "def": "The room where food is cooked.",
+    "sentence": "\u201cSomething smells delicious in the kitchen.\u201d"
+   },
+   {
+    "word": "library",
+    "pos": "noun",
+    "def": "A place where books are kept for people to borrow.",
+    "sentence": "\u201cI borrowed three books from the library.\u201d"
+   },
+   {
+    "word": "morning",
+    "pos": "noun",
+    "def": "The early part of the day.",
+    "sentence": "\u201cI eat breakfast every morning.\u201d"
+   },
+   {
+    "word": "popcorn",
+    "pos": "noun",
+    "def": "Corn kernels that puff up when heated.",
+    "sentence": "\u201cWe ate popcorn during the movie.\u201d"
+   },
+   {
+    "word": "sandwich",
+    "pos": "noun",
+    "def": "Food between two slices of bread.",
+    "sentence": "\u201cI packed a cheese sandwich for the trip.\u201d"
+   },
+   {
+    "word": "scissors",
+    "pos": "noun",
+    "def": "A tool with two blades for cutting.",
+    "sentence": "\u201cUse scissors to cut out the shapes.\u201d"
+   },
+   {
+    "word": "teacher",
+    "pos": "noun",
+    "def": "A person who helps students learn.",
+    "sentence": "\u201cOur teacher loves science.\u201d"
+   },
+   {
+    "word": "thunder",
+    "pos": "noun",
+    "def": "The loud noise that comes after lightning.",
+    "sentence": "\u201cThe thunder made the dog hide.\u201d"
+   },
+   {
+    "word": "umbrella",
+    "pos": "noun",
+    "def": "A folding cover that keeps rain off you.",
+    "sentence": "\u201cDon't forget your umbrella today.\u201d"
+   },
+   {
+    "word": "vegetable",
+    "pos": "noun",
+    "def": "A plant or part of a plant that we eat.",
+    "sentence": "\u201cA carrot is my favorite vegetable.\u201d"
+   },
+   {
+    "word": "weather",
+    "pos": "noun",
+    "def": "What it is like outside, such as sunny or rainy.",
+    "sentence": "\u201cThe weather is warm and sunny.\u201d"
+   },
+   {
+    "word": "whisper",
+    "pos": "verb",
+    "def": "To speak very softly.",
+    "sentence": "\u201cPlease whisper in the library.\u201d"
+   },
+   {
+    "word": "wonderful",
+    "pos": "adjective",
+    "def": "Very good; amazing.",
+    "sentence": "\u201cWe had a wonderful time at the beach.\u201d"
+   },
+   {
+    "word": "yesterday",
+    "pos": "noun",
+    "def": "The day before today.",
+    "sentence": "\u201cYesterday we went to the zoo.\u201d"
+   },
+   {
+    "word": "tomorrow",
+    "pos": "noun",
+    "def": "The day after today.",
+    "sentence": "\u201cTomorrow is our spelling bee!\u201d"
+   },
+   {
+    "word": "beautiful",
+    "pos": "adjective",
+    "def": "Very pretty or pleasing.",
+    "sentence": "\u201cThe sunset was beautiful.\u201d"
+   },
+   {
+    "word": "island",
+    "pos": "noun",
+    "def": "Land with water all around it.",
+    "sentence": "\u201cWe took a boat to the island.\u201d"
+   },
+   {
+    "word": "nature",
+    "pos": "noun",
+    "def": "Plants, animals, and the world not made by people.",
+    "sentence": "\u201cWe took a walk to enjoy nature.\u201d"
+   },
+   {
+    "word": "castle",
+    "pos": "noun",
+    "def": "A large, strong building with towers and walls.",
+    "sentence": "\u201cThe princess lived in a castle.\u201d"
+   },
+   {
+    "word": "chicken",
+    "pos": "noun",
+    "def": "A farm bird that lays eggs.",
+    "sentence": "\u201cThe chicken pecked at the corn.\u201d"
+   },
+   {
+    "word": "carrot",
+    "pos": "noun",
+    "def": "A long orange vegetable that grows underground.",
+    "sentence": "\u201cThe rabbit ate a crunchy carrot.\u201d"
+   },
+   {
+    "word": "pumpkin",
+    "pos": "noun",
+    "def": "A large, round, orange vegetable.",
+    "sentence": "\u201cWe carved a face into the pumpkin.\u201d"
+   },
+   {
+    "word": "squirrel",
+    "pos": "noun",
+    "def": "A small animal with a bushy tail that lives in trees.",
+    "sentence": "\u201cThe squirrel gathered nuts for winter.\u201d"
+   },
+   {
+    "word": "octopus",
+    "pos": "noun",
+    "def": "A sea animal with eight long arms.",
+    "sentence": "\u201cThe octopus changed color to hide.\u201d"
+   },
+   {
+    "word": "together",
+    "pos": "adverb",
+    "def": "With each other.",
+    "sentence": "\u201cWe worked together to clean the room.\u201d"
+   }
+  ]
+ },
+ "3": {
+  "core": [
+   {
+    "word": "address",
+    "pos": "noun",
+    "def": "The number, street, and town where someone lives.",
+    "sentence": "\u201cWrite your address on the envelope.\u201d"
+   },
+   {
+    "word": "angry",
+    "pos": "adjective",
+    "def": "Feeling very upset or mad.",
+    "sentence": "\u201cHe was angry when his tower fell over.\u201d"
+   },
+   {
+    "word": "answer",
+    "pos": "noun",
+    "def": "A reply to a question.",
+    "sentence": "\u201cShe knew the answer right away.\u201d"
+   },
+   {
+    "word": "arrive",
+    "pos": "verb",
+    "def": "To reach a place.",
+    "sentence": "\u201cThe guests will arrive at noon.\u201d"
+   },
+   {
+    "word": "autumn",
+    "pos": "noun",
+    "def": "The season after summer when leaves fall; also called fall.",
+    "sentence": "\u201cThe leaves turn orange in autumn.\u201d"
+   },
+   {
+    "word": "blanket",
+    "pos": "noun",
+    "def": "A warm cover used on a bed.",
+    "sentence": "\u201cI snuggled under my soft blanket.\u201d"
+   },
+   {
+    "word": "bottle",
+    "pos": "noun",
+    "def": "A container with a narrow neck for liquids.",
+    "sentence": "\u201cFill your water bottle before the game.\u201d"
+   },
+   {
+    "word": "bridge",
+    "pos": "noun",
+    "def": "A structure built over a river or road so people can cross.",
+    "sentence": "\u201cWe walked across the bridge.\u201d"
+   },
+   {
+    "word": "bright",
+    "pos": "adjective",
+    "def": "Giving off a lot of light.",
+    "sentence": "\u201cThe bright sun made us squint.\u201d"
+   },
+   {
+    "word": "bubble",
+    "pos": "noun",
+    "def": "A thin ball of liquid filled with air.",
+    "sentence": "\u201cThe baby tried to catch a bubble.\u201d"
+   },
+   {
+    "word": "build",
+    "pos": "verb",
+    "def": "To make something by putting parts together.",
+    "sentence": "\u201cLet's build a birdhouse.\u201d"
+   },
+   {
+    "word": "cabin",
+    "pos": "noun",
+    "def": "A small, simple house, often made of wood.",
+    "sentence": "\u201cWe stayed in a cabin in the mountains.\u201d"
+   },
+   {
+    "word": "capture",
+    "pos": "verb",
+    "def": "To catch and hold.",
+    "sentence": "\u201cThe photo will capture this happy moment.\u201d"
+   },
+   {
+    "word": "careful",
+    "pos": "adjective",
+    "def": "Paying close attention to avoid mistakes or danger.",
+    "sentence": "\u201cBe careful when you carry the glass.\u201d"
+   },
+   {
+    "word": "cereal",
+    "pos": "noun",
+    "def": "A breakfast food made from grains.",
+    "sentence": "\u201cI eat cereal with milk every morning.\u201d"
+   },
+   {
+    "word": "chalk",
+    "pos": "noun",
+    "def": "A soft white stick used for writing on boards.",
+    "sentence": "\u201cThe children drew hopscotch with chalk.\u201d"
+   },
+   {
+    "word": "cheerful",
+    "pos": "adjective",
+    "def": "Happy and full of good spirits.",
+    "sentence": "\u201cHer cheerful smile made everyone happy.\u201d"
+   },
+   {
+    "word": "circle",
+    "pos": "noun",
+    "def": "A perfectly round shape.",
+    "sentence": "\u201cWe sat in a circle for the game.\u201d"
+   },
+   {
+    "word": "climb",
+    "pos": "verb",
+    "def": "To go up something using your hands and feet.",
+    "sentence": "\u201cThe kids love to climb the jungle gym.\u201d"
+   },
+   {
+    "word": "clever",
+    "pos": "adjective",
+    "def": "Quick to learn and understand; smart.",
+    "sentence": "\u201cThe clever fox found a way out.\u201d"
+   },
+   {
+    "word": "cotton",
+    "pos": "noun",
+    "def": "Soft fibers from a plant, used to make cloth.",
+    "sentence": "\u201cMy T-shirt is made of cotton.\u201d"
+   },
+   {
+    "word": "cousin",
+    "pos": "noun",
+    "def": "The child of your aunt or uncle.",
+    "sentence": "\u201cMy cousin is visiting from Athens.\u201d"
+   },
+   {
+    "word": "danger",
+    "pos": "noun",
+    "def": "The chance of being hurt.",
+    "sentence": "\u201cThe sign warned of danger ahead.\u201d"
+   },
+   {
+    "word": "desert",
+    "pos": "noun",
+    "def": "A dry place with very little rain.",
+    "sentence": "\u201cCamels can live in the desert.\u201d"
+   },
+   {
+    "word": "double",
+    "pos": "adjective",
+    "def": "Twice as much.",
+    "sentence": "\u201cHe ordered a double scoop of ice cream.\u201d"
+   },
+   {
+    "word": "dozen",
+    "pos": "noun",
+    "def": "A group of twelve.",
+    "sentence": "\u201cMom bought a dozen eggs.\u201d"
+   },
+   {
+    "word": "eagle",
+    "pos": "noun",
+    "def": "A large bird with strong wings and sharp eyes.",
+    "sentence": "\u201cAn eagle soared over the mountain.\u201d"
+   },
+   {
+    "word": "early",
+    "pos": "adverb",
+    "def": "Before the usual time.",
+    "sentence": "\u201cWe woke up early to watch the sunrise.\u201d"
+   },
+   {
+    "word": "enough",
+    "pos": "adjective",
+    "def": "As much as is needed.",
+    "sentence": "\u201cDo we have enough chairs for everyone?\u201d"
+   },
+   {
+    "word": "explore",
+    "pos": "verb",
+    "def": "To travel through a place to learn about it.",
+    "sentence": "\u201cWe will explore the cave with flashlights.\u201d"
+   },
+   {
+    "word": "famous",
+    "pos": "adjective",
+    "def": "Known by many people.",
+    "sentence": "\u201cThe famous singer waved to her fans.\u201d"
+   },
+   {
+    "word": "favorite",
+    "pos": "adjective",
+    "def": "Liked more than all the others.",
+    "sentence": "\u201cBlue is my favorite color.\u201d"
+   },
+   {
+    "word": "forest",
+    "pos": "noun",
+    "def": "A large area covered with trees.",
+    "sentence": "\u201cDeer live deep in the forest.\u201d"
+   },
+   {
+    "word": "fossil",
+    "pos": "noun",
+    "def": "The hardened remains of a plant or animal from long ago.",
+    "sentence": "\u201cWe found a fossil of a seashell in the rock.\u201d"
+   },
+   {
+    "word": "freeze",
+    "pos": "verb",
+    "def": "To turn into ice because of cold.",
+    "sentence": "\u201cWater will freeze in the freezer.\u201d"
+   },
+   {
+    "word": "frighten",
+    "pos": "verb",
+    "def": "To make someone afraid.",
+    "sentence": "\u201cThe loud noise might frighten the baby.\u201d"
+   },
+   {
+    "word": "gentle",
+    "pos": "adjective",
+    "def": "Kind, soft, and careful.",
+    "sentence": "\u201cBe gentle when you hold the kitten.\u201d"
+   },
+   {
+    "word": "globe",
+    "pos": "noun",
+    "def": "A round model of the Earth.",
+    "sentence": "\u201cFind Greece on the globe.\u201d"
+   },
+   {
+    "word": "guess",
+    "pos": "verb",
+    "def": "To give an answer when you are not sure.",
+    "sentence": "\u201cCan you guess what is in the box?\u201d"
+   },
+   {
+    "word": "hammer",
+    "pos": "noun",
+    "def": "A tool used to hit nails.",
+    "sentence": "\u201cDad used a hammer to hang the picture.\u201d"
+   },
+   {
+    "word": "harvest",
+    "pos": "noun",
+    "def": "The gathering of crops when they are ripe.",
+    "sentence": "\u201cThe olive harvest happens in the fall.\u201d"
+   },
+   {
+    "word": "heavy",
+    "pos": "adjective",
+    "def": "Hard to lift; weighing a lot.",
+    "sentence": "\u201cThis bag of books is heavy.\u201d"
+   },
+   {
+    "word": "honey",
+    "pos": "noun",
+    "def": "A sweet, sticky food made by bees.",
+    "sentence": "\u201cI like honey in my yogurt.\u201d"
+   },
+   {
+    "word": "hungry",
+    "pos": "adjective",
+    "def": "Wanting or needing food.",
+    "sentence": "\u201cI am hungry after soccer practice.\u201d"
+   },
+   {
+    "word": "insect",
+    "pos": "noun",
+    "def": "A small animal with six legs and three body parts.",
+    "sentence": "\u201cAn ant is an insect.\u201d"
+   },
+   {
+    "word": "invite",
+    "pos": "verb",
+    "def": "To ask someone to come to an event.",
+    "sentence": "\u201cI will invite my whole class to my party.\u201d"
+   },
+   {
+    "word": "journey",
+    "pos": "noun",
+    "def": "A trip from one place to another.",
+    "sentence": "\u201cThe journey to the island took two hours.\u201d"
+   },
+   {
+    "word": "juice",
+    "pos": "noun",
+    "def": "The liquid that comes from fruit or vegetables.",
+    "sentence": "\u201cI squeezed oranges to make juice.\u201d"
+   },
+   {
+    "word": "kindness",
+    "pos": "noun",
+    "def": "Being friendly, caring, and helpful.",
+    "sentence": "\u201cHer kindness made the new student feel welcome.\u201d"
+   },
+   {
+    "word": "knife",
+    "pos": "noun",
+    "def": "A tool with a sharp blade for cutting.",
+    "sentence": "\u201cUse a butter knife to spread the jam.\u201d"
+   },
+   {
+    "word": "ladder",
+    "pos": "noun",
+    "def": "A set of steps used for climbing up and down.",
+    "sentence": "\u201cHe climbed the ladder to pick lemons.\u201d"
+   },
+   {
+    "word": "lemon",
+    "pos": "noun",
+    "def": "A sour yellow fruit.",
+    "sentence": "\u201cShe added lemon to her tea.\u201d"
+   },
+   {
+    "word": "listen",
+    "pos": "verb",
+    "def": "To pay attention to sounds.",
+    "sentence": "\u201cListen carefully to each word.\u201d"
+   },
+   {
+    "word": "machine",
+    "pos": "noun",
+    "def": "A tool with moving parts that does work.",
+    "sentence": "\u201cThe washing machine cleans our clothes.\u201d"
+   },
+   {
+    "word": "magnet",
+    "pos": "noun",
+    "def": "An object that pulls iron or steel toward it.",
+    "sentence": "\u201cThe magnet picked up the paper clips.\u201d"
+   },
+   {
+    "word": "market",
+    "pos": "noun",
+    "def": "A place where people buy and sell goods.",
+    "sentence": "\u201cWe bought fresh fish at the market.\u201d"
+   },
+   {
+    "word": "middle",
+    "pos": "noun",
+    "def": "The center of something.",
+    "sentence": "\u201cStand in the middle of the circle.\u201d"
+   },
+   {
+    "word": "minute",
+    "pos": "noun",
+    "def": "Sixty seconds of time.",
+    "sentence": "\u201cWait one minute, please.\u201d"
+   },
+   {
+    "word": "mirror",
+    "pos": "noun",
+    "def": "A piece of glass that shows your reflection.",
+    "sentence": "\u201cShe checked her hair in the mirror.\u201d"
+   },
+   {
+    "word": "neighbor",
+    "pos": "noun",
+    "def": "A person who lives near you.",
+    "sentence": "\u201cOur neighbor has a friendly dog.\u201d"
+   },
+   {
+    "word": "noisy",
+    "pos": "adjective",
+    "def": "Making a lot of sound.",
+    "sentence": "\u201cThe cafeteria is noisy at lunchtime.\u201d"
+   },
+   {
+    "word": "ocean",
+    "pos": "noun",
+    "def": "A very large body of salt water.",
+    "sentence": "\u201cSharks swim in the ocean.\u201d"
+   },
+   {
+    "word": "office",
+    "pos": "noun",
+    "def": "A room or building where people work.",
+    "sentence": "\u201cPlease take this note to the office.\u201d"
+   },
+   {
+    "word": "often",
+    "pos": "adverb",
+    "def": "Many times.",
+    "sentence": "\u201cWe often walk by the sea.\u201d"
+   },
+   {
+    "word": "planet",
+    "pos": "noun",
+    "def": "A large body in space that moves around a star.",
+    "sentence": "\u201cEarth is the planet we live on.\u201d"
+   },
+   {
+    "word": "pretend",
+    "pos": "verb",
+    "def": "To act as if something is true when it is not.",
+    "sentence": "\u201cLet's pretend we are astronauts.\u201d"
+   },
+   {
+    "word": "promise",
+    "pos": "verb",
+    "def": "To say that you will surely do something.",
+    "sentence": "\u201cI promise to clean my room.\u201d"
+   },
+   {
+    "word": "puzzle",
+    "pos": "noun",
+    "def": "A game or problem that makes you think.",
+    "sentence": "\u201cWe finished the hundred-piece puzzle.\u201d"
+   },
+   {
+    "word": "quiet",
+    "pos": "adjective",
+    "def": "Making little or no sound.",
+    "sentence": "\u201cThe classroom was quiet during the test.\u201d"
+   },
+   {
+    "word": "rescue",
+    "pos": "verb",
+    "def": "To save someone from danger.",
+    "sentence": "\u201cThe firefighter helped rescue the cat.\u201d"
+   },
+   {
+    "word": "river",
+    "pos": "noun",
+    "def": "A large stream of water that flows into a sea or lake.",
+    "sentence": "\u201cWe skipped stones on the river.\u201d"
+   },
+   {
+    "word": "rocket",
+    "pos": "noun",
+    "def": "A vehicle that travels into space.",
+    "sentence": "\u201cThe rocket blasted off into the sky.\u201d"
+   },
+   {
+    "word": "season",
+    "pos": "noun",
+    "def": "One of the four parts of the year.",
+    "sentence": "\u201cSummer is my favorite season.\u201d"
+   },
+   {
+    "word": "shadow",
+    "pos": "noun",
+    "def": "A dark shape made when something blocks the light.",
+    "sentence": "\u201cMy shadow is long in the evening.\u201d"
+   },
+   {
+    "word": "sneeze",
+    "pos": "verb",
+    "def": "To blow air out of your nose suddenly.",
+    "sentence": "\u201cDust makes me sneeze.\u201d"
+   },
+   {
+    "word": "special",
+    "pos": "adjective",
+    "def": "Different from others in a good way.",
+    "sentence": "\u201cToday is a special day.\u201d"
+   },
+   {
+    "word": "sugar",
+    "pos": "noun",
+    "def": "A sweet substance used in food.",
+    "sentence": "\u201cDon't put too much sugar in the lemonade.\u201d"
+   },
+   {
+    "word": "surprise",
+    "pos": "noun",
+    "def": "Something that you did not expect.",
+    "sentence": "\u201cThe party was a big surprise.\u201d"
+   },
+   {
+    "word": "travel",
+    "pos": "verb",
+    "def": "To go from one place to another.",
+    "sentence": "\u201cWe travel to the village every summer.\u201d"
+   },
+   {
+    "word": "village",
+    "pos": "noun",
+    "def": "A small town in the countryside.",
+    "sentence": "\u201cMy grandparents live in a mountain village.\u201d"
+   }
+  ],
+  "challenge": [
+   {
+    "word": "adventure",
+    "pos": "noun",
+    "def": "An exciting or unusual experience.",
+    "sentence": "\u201cSailing to the island was a great adventure.\u201d"
+   },
+   {
+    "word": "alphabet",
+    "pos": "noun",
+    "def": "The letters of a language in order.",
+    "sentence": "\u201cThe Greek alphabet begins with alpha.\u201d"
+   },
+   {
+    "word": "astronaut",
+    "pos": "noun",
+    "def": "A person who travels into space.",
+    "sentence": "\u201cThe astronaut floated inside the space station.\u201d"
+   },
+   {
+    "word": "calendar",
+    "pos": "noun",
+    "def": "A chart showing the days, weeks, and months of a year.",
+    "sentence": "\u201cMark the spelling bee on the calendar.\u201d"
+   },
+   {
+    "word": "caterpillar",
+    "pos": "noun",
+    "def": "A worm-like creature that turns into a butterfly or moth.",
+    "sentence": "\u201cThe caterpillar munched on a leaf.\u201d"
+   },
+   {
+    "word": "celebrate",
+    "pos": "verb",
+    "def": "To do something fun for a special event.",
+    "sentence": "\u201cWe celebrate the New Year with fireworks.\u201d"
+   },
+   {
+    "word": "chocolate",
+    "pos": "noun",
+    "def": "A sweet food made from cacao beans.",
+    "sentence": "\u201cHe shared his chocolate with me.\u201d"
+   },
+   {
+    "word": "community",
+    "pos": "noun",
+    "def": "A group of people who live or work together in one place.",
+    "sentence": "\u201cOur school community planted trees together.\u201d"
+   },
+   {
+    "word": "computer",
+    "pos": "noun",
+    "def": "An electronic machine that stores and works with information.",
+    "sentence": "\u201cWe use the computer to type our stories.\u201d"
+   },
+   {
+    "word": "delicious",
+    "pos": "adjective",
+    "def": "Tasting very good.",
+    "sentence": "\u201cGrandma's spinach pie is delicious.\u201d"
+   },
+   {
+    "word": "different",
+    "pos": "adjective",
+    "def": "Not the same.",
+    "sentence": "\u201cEvery snowflake is different.\u201d"
+   },
+   {
+    "word": "discover",
+    "pos": "verb",
+    "def": "To find something for the first time.",
+    "sentence": "\u201cScientists discover new animals every year.\u201d"
+   },
+   {
+    "word": "electric",
+    "pos": "adjective",
+    "def": "Using or making electricity.",
+    "sentence": "\u201cThe electric train zoomed around the track.\u201d"
+   },
+   {
+    "word": "envelope",
+    "pos": "noun",
+    "def": "A paper cover for a letter.",
+    "sentence": "\u201cShe sealed the envelope and mailed it.\u201d"
+   },
+   {
+    "word": "exercise",
+    "pos": "noun",
+    "def": "Activity that keeps your body strong and healthy.",
+    "sentence": "\u201cRunning is good exercise.\u201d"
+   },
+   {
+    "word": "February",
+    "pos": "noun",
+    "def": "The second month of the year.",
+    "sentence": "\u201cFebruary is the shortest month.\u201d"
+   },
+   {
+    "word": "grandmother",
+    "pos": "noun",
+    "def": "The mother of your mother or father.",
+    "sentence": "\u201cMy grandmother tells the best stories.\u201d"
+   },
+   {
+    "word": "hospital",
+    "pos": "noun",
+    "def": "A building where sick or hurt people get care.",
+    "sentence": "\u201cMy baby brother was born in this hospital.\u201d"
+   },
+   {
+    "word": "imagine",
+    "pos": "verb",
+    "def": "To make a picture in your mind.",
+    "sentence": "\u201cImagine you can fly like a bird.\u201d"
+   },
+   {
+    "word": "important",
+    "pos": "adjective",
+    "def": "Having great value or meaning.",
+    "sentence": "\u201cIt is important to wear a helmet.\u201d"
+   },
+   {
+    "word": "instrument",
+    "pos": "noun",
+    "def": "An object used to make music.",
+    "sentence": "\u201cThe violin is my favorite instrument.\u201d"
+   },
+   {
+    "word": "mountain",
+    "pos": "noun",
+    "def": "A very high hill.",
+    "sentence": "\u201cMount Olympus is the highest mountain in Greece.\u201d"
+   },
+   {
+    "word": "necklace",
+    "pos": "noun",
+    "def": "Jewelry worn around the neck.",
+    "sentence": "\u201cShe wore a necklace made of shells.\u201d"
+   },
+   {
+    "word": "penguin",
+    "pos": "noun",
+    "def": "A black-and-white bird that swims but cannot fly.",
+    "sentence": "\u201cThe penguin slid on its belly across the ice.\u201d"
+   },
+   {
+    "word": "question",
+    "pos": "noun",
+    "def": "Something you ask to get an answer.",
+    "sentence": "\u201cRaise your hand if you have a question.\u201d"
+   },
+   {
+    "word": "restaurant",
+    "pos": "noun",
+    "def": "A place where people buy and eat meals.",
+    "sentence": "\u201cWe ate dinner at a restaurant by the harbor.\u201d"
+   },
+   {
+    "word": "skeleton",
+    "pos": "noun",
+    "def": "All the bones of a body.",
+    "sentence": "\u201cThe human skeleton has 206 bones.\u201d"
+   },
+   {
+    "word": "telephone",
+    "pos": "noun",
+    "def": "A device used to talk to someone far away.",
+    "sentence": "\u201cThe telephone rang during dinner.\u201d"
+   },
+   {
+    "word": "thousand",
+    "pos": "noun",
+    "def": "The number 1,000.",
+    "sentence": "\u201cThere are a thousand books in our library.\u201d"
+   },
+   {
+    "word": "volcano",
+    "pos": "noun",
+    "def": "A mountain that can erupt with hot melted rock.",
+    "sentence": "\u201cSantorini was shaped by a volcano.\u201d"
+   }
+  ]
+ },
+ "4": {
+  "core": [
+   {
+    "word": "absent",
+    "pos": "adjective",
+    "def": "Not present; away.",
+    "sentence": "\u201cThree students were absent with the flu.\u201d"
+   },
+   {
+    "word": "accident",
+    "pos": "noun",
+    "def": "Something that happens by chance, often causing harm.",
+    "sentence": "\u201cI spilled the paint by accident.\u201d"
+   },
+   {
+    "word": "ancient",
+    "pos": "adjective",
+    "def": "Very, very old; from long ago.",
+    "sentence": "\u201cWe visited ancient ruins in Delphi.\u201d"
+   },
+   {
+    "word": "anxious",
+    "pos": "adjective",
+    "def": "Worried or nervous about something.",
+    "sentence": "\u201cShe felt anxious before her piano recital.\u201d"
+   },
+   {
+    "word": "applause",
+    "pos": "noun",
+    "def": "Clapping to show you liked something.",
+    "sentence": "\u201cThe play ended with loud applause.\u201d"
+   },
+   {
+    "word": "balance",
+    "pos": "verb",
+    "def": "To keep steady without falling.",
+    "sentence": "\u201cCan you balance a book on your head?\u201d"
+   },
+   {
+    "word": "bargain",
+    "pos": "noun",
+    "def": "Something bought for less than its usual price.",
+    "sentence": "\u201cThe bike was a bargain at the yard sale.\u201d"
+   },
+   {
+    "word": "believe",
+    "pos": "verb",
+    "def": "To think something is true.",
+    "sentence": "\u201cI believe our team will win.\u201d"
+   },
+   {
+    "word": "breathe",
+    "pos": "verb",
+    "def": "To take air into your body and let it out.",
+    "sentence": "\u201cBreathe deeply before you begin.\u201d"
+   },
+   {
+    "word": "brilliant",
+    "pos": "adjective",
+    "def": "Very bright or very smart.",
+    "sentence": "\u201cShe had a brilliant idea for the project.\u201d"
+   },
+   {
+    "word": "canyon",
+    "pos": "noun",
+    "def": "A deep valley with steep sides.",
+    "sentence": "\u201cThe river carved a deep canyon.\u201d"
+   },
+   {
+    "word": "captain",
+    "pos": "noun",
+    "def": "The leader of a ship or team.",
+    "sentence": "\u201cThe captain steered the ship into port.\u201d"
+   },
+   {
+    "word": "century",
+    "pos": "noun",
+    "def": "A period of one hundred years.",
+    "sentence": "\u201cThis church is more than a century old.\u201d"
+   },
+   {
+    "word": "certain",
+    "pos": "adjective",
+    "def": "Sure; without doubt.",
+    "sentence": "\u201cAre you certain you locked the door?\u201d"
+   },
+   {
+    "word": "choir",
+    "pos": "noun",
+    "def": "A group of people who sing together.",
+    "sentence": "\u201cOur school choir sang at the concert.\u201d"
+   },
+   {
+    "word": "climate",
+    "pos": "noun",
+    "def": "The usual weather of a place over many years.",
+    "sentence": "\u201cGreece has a warm, sunny climate.\u201d"
+   },
+   {
+    "word": "coastal",
+    "pos": "adjective",
+    "def": "Near the sea or the shore.",
+    "sentence": "\u201cWe visited a small coastal town.\u201d"
+   },
+   {
+    "word": "collect",
+    "pos": "verb",
+    "def": "To gather things together.",
+    "sentence": "\u201cHe likes to collect stamps from other countries.\u201d"
+   },
+   {
+    "word": "comfort",
+    "pos": "verb",
+    "def": "To make someone feel better.",
+    "sentence": "\u201cShe tried to comfort her crying friend.\u201d"
+   },
+   {
+    "word": "compass",
+    "pos": "noun",
+    "def": "A tool that shows north, south, east, and west.",
+    "sentence": "\u201cThe hikers used a compass to find their way.\u201d"
+   },
+   {
+    "word": "curious",
+    "pos": "adjective",
+    "def": "Eager to learn or know about something.",
+    "sentence": "\u201cThe curious kitten peeked into the bag.\u201d"
+   },
+   {
+    "word": "decide",
+    "pos": "verb",
+    "def": "To make up your mind.",
+    "sentence": "\u201cI can't decide which book to read.\u201d"
+   },
+   {
+    "word": "describe",
+    "pos": "verb",
+    "def": "To tell what something is like.",
+    "sentence": "\u201cDescribe your favorite place in three sentences.\u201d"
+   },
+   {
+    "word": "dolphin",
+    "pos": "noun",
+    "def": "A smart sea mammal with a long snout.",
+    "sentence": "\u201cA dolphin leaped beside our boat.\u201d"
+   },
+   {
+    "word": "eager",
+    "pos": "adjective",
+    "def": "Wanting very much to do something.",
+    "sentence": "\u201cThe students were eager to start the experiment.\u201d"
+   },
+   {
+    "word": "echo",
+    "pos": "noun",
+    "def": "A sound that bounces back to you.",
+    "sentence": "\u201cWe heard an echo in the cave.\u201d"
+   },
+   {
+    "word": "elbow",
+    "pos": "noun",
+    "def": "The joint in the middle of your arm.",
+    "sentence": "\u201cHe bumped his elbow on the desk.\u201d"
+   },
+   {
+    "word": "empty",
+    "pos": "adjective",
+    "def": "Having nothing inside.",
+    "sentence": "\u201cThe cookie jar is empty!\u201d"
+   },
+   {
+    "word": "energy",
+    "pos": "noun",
+    "def": "The power or strength to do things.",
+    "sentence": "\u201cBreakfast gives you energy for the day.\u201d"
+   },
+   {
+    "word": "escape",
+    "pos": "verb",
+    "def": "To get away from something.",
+    "sentence": "\u201cThe hamster tried to escape from its cage.\u201d"
+   },
+   {
+    "word": "except",
+    "pos": "preposition",
+    "def": "Not including.",
+    "sentence": "\u201cEveryone came except my cousin.\u201d"
+   },
+   {
+    "word": "fasten",
+    "pos": "verb",
+    "def": "To attach or close tightly.",
+    "sentence": "\u201cFasten your seat belt.\u201d"
+   },
+   {
+    "word": "feather",
+    "pos": "noun",
+    "def": "One of the light, soft parts that cover a bird's body.",
+    "sentence": "\u201cA blue feather floated to the ground.\u201d"
+   },
+   {
+    "word": "fierce",
+    "pos": "adjective",
+    "def": "Wild, strong, and dangerous.",
+    "sentence": "\u201cThe fierce wind bent the trees.\u201d"
+   },
+   {
+    "word": "flavor",
+    "pos": "noun",
+    "def": "The taste of something.",
+    "sentence": "\u201cStrawberry is my favorite flavor of ice cream.\u201d"
+   },
+   {
+    "word": "fortune",
+    "pos": "noun",
+    "def": "Luck, or a large amount of money.",
+    "sentence": "\u201cIt was good fortune that we found the lost ring.\u201d"
+   },
+   {
+    "word": "fountain",
+    "pos": "noun",
+    "def": "A structure that shoots water into the air.",
+    "sentence": "\u201cWe tossed coins into the fountain.\u201d"
+   },
+   {
+    "word": "gadget",
+    "pos": "noun",
+    "def": "A small, clever tool or device.",
+    "sentence": "\u201cThis kitchen gadget peels apples.\u201d"
+   },
+   {
+    "word": "glacier",
+    "pos": "noun",
+    "def": "A huge, slow-moving mass of ice.",
+    "sentence": "\u201cThe glacier has been melting for years.\u201d"
+   },
+   {
+    "word": "gravity",
+    "pos": "noun",
+    "def": "The force that pulls things toward the Earth.",
+    "sentence": "\u201cGravity makes the ball fall to the ground.\u201d"
+   },
+   {
+    "word": "guard",
+    "pos": "verb",
+    "def": "To watch over and protect.",
+    "sentence": "\u201cThe dog will guard the house.\u201d"
+   },
+   {
+    "word": "height",
+    "pos": "noun",
+    "def": "How tall something is.",
+    "sentence": "\u201cThe nurse measured my height.\u201d"
+   },
+   {
+    "word": "hollow",
+    "pos": "adjective",
+    "def": "Empty inside.",
+    "sentence": "\u201cAn owl lives in the hollow tree.\u201d"
+   },
+   {
+    "word": "honest",
+    "pos": "adjective",
+    "def": "Truthful; not lying.",
+    "sentence": "\u201cThank you for being honest about the broken vase.\u201d"
+   },
+   {
+    "word": "humid",
+    "pos": "adjective",
+    "def": "Damp and sticky because there is a lot of water in the air.",
+    "sentence": "\u201cThe air feels humid before a storm.\u201d"
+   },
+   {
+    "word": "include",
+    "pos": "verb",
+    "def": "To make something or someone part of a group.",
+    "sentence": "\u201cLet's include the new student in our game.\u201d"
+   },
+   {
+    "word": "invent",
+    "pos": "verb",
+    "def": "To create something new for the first time.",
+    "sentence": "\u201cWho will invent the next great toy?\u201d"
+   },
+   {
+    "word": "jealous",
+    "pos": "adjective",
+    "def": "Upset because someone has something you want.",
+    "sentence": "\u201cHe was jealous of his friend's new bike.\u201d"
+   },
+   {
+    "word": "knowledge",
+    "pos": "noun",
+    "def": "Facts and information that you know.",
+    "sentence": "\u201cReading builds your knowledge.\u201d"
+   },
+   {
+    "word": "language",
+    "pos": "noun",
+    "def": "Words people use to speak and write.",
+    "sentence": "\u201cShe speaks Greek, English, and a third language.\u201d"
+   },
+   {
+    "word": "lizard",
+    "pos": "noun",
+    "def": "A small reptile with four legs and a long tail.",
+    "sentence": "\u201cA lizard sunned itself on the rock.\u201d"
+   },
+   {
+    "word": "loyal",
+    "pos": "adjective",
+    "def": "Faithful to a person or idea.",
+    "sentence": "\u201cMy dog is a loyal friend.\u201d"
+   },
+   {
+    "word": "measure",
+    "pos": "verb",
+    "def": "To find the size or amount of something.",
+    "sentence": "\u201cMeasure the table with a ruler.\u201d"
+   },
+   {
+    "word": "memory",
+    "pos": "noun",
+    "def": "Something you remember.",
+    "sentence": "\u201cMy favorite memory is our trip to Crete.\u201d"
+   },
+   {
+    "word": "message",
+    "pos": "noun",
+    "def": "Information sent from one person to another.",
+    "sentence": "\u201cI left a message for my teacher.\u201d"
+   },
+   {
+    "word": "mystery",
+    "pos": "noun",
+    "def": "Something that is hard to explain or understand.",
+    "sentence": "\u201cWho ate the last cookie is a mystery.\u201d"
+   },
+   {
+    "word": "narrow",
+    "pos": "adjective",
+    "def": "Not wide.",
+    "sentence": "\u201cThe old streets of the village are narrow.\u201d"
+   },
+   {
+    "word": "native",
+    "pos": "adjective",
+    "def": "Born in or belonging to a certain place.",
+    "sentence": "\u201cThe olive tree is native to the Mediterranean.\u201d"
+   },
+   {
+    "word": "nervous",
+    "pos": "adjective",
+    "def": "Worried or a little afraid.",
+    "sentence": "\u201cI was nervous on my first day of school.\u201d"
+   },
+   {
+    "word": "object",
+    "pos": "noun",
+    "def": "A thing you can see and touch.",
+    "sentence": "\u201cName an object that is round.\u201d"
+   },
+   {
+    "word": "orbit",
+    "pos": "verb",
+    "def": "To travel in a path around a planet or star.",
+    "sentence": "\u201cThe Moon and Earth orbit the Sun together.\u201d"
+   },
+   {
+    "word": "pattern",
+    "pos": "noun",
+    "def": "A design or order that repeats.",
+    "sentence": "\u201cThe tiles make a pattern of stars.\u201d"
+   },
+   {
+    "word": "pebble",
+    "pos": "noun",
+    "def": "A small, smooth stone.",
+    "sentence": "\u201cShe found a white pebble on the beach.\u201d"
+   },
+   {
+    "word": "pirate",
+    "pos": "noun",
+    "def": "A person who robs ships at sea.",
+    "sentence": "\u201cThe pirate buried his treasure.\u201d"
+   },
+   {
+    "word": "pleasant",
+    "pos": "adjective",
+    "def": "Nice and enjoyable.",
+    "sentence": "\u201cWe had a pleasant walk by the sea.\u201d"
+   },
+   {
+    "word": "polite",
+    "pos": "adjective",
+    "def": "Having good manners.",
+    "sentence": "\u201cIt is polite to say thank you.\u201d"
+   },
+   {
+    "word": "prairie",
+    "pos": "noun",
+    "def": "A large, flat area of grassland.",
+    "sentence": "\u201cBison once roamed the prairie.\u201d"
+   },
+   {
+    "word": "protect",
+    "pos": "verb",
+    "def": "To keep safe from harm.",
+    "sentence": "\u201cSunscreen helps protect your skin.\u201d"
+   },
+   {
+    "word": "raccoon",
+    "pos": "noun",
+    "def": "A furry animal with a striped tail and a black mask on its face.",
+    "sentence": "\u201cA raccoon knocked over the trash can.\u201d"
+   },
+   {
+    "word": "recess",
+    "pos": "noun",
+    "def": "A break from work or school.",
+    "sentence": "\u201cWe play soccer at recess.\u201d"
+   },
+   {
+    "word": "report",
+    "pos": "noun",
+    "def": "A written or spoken account of something.",
+    "sentence": "\u201cI wrote a report about sea turtles.\u201d"
+   },
+   {
+    "word": "sailor",
+    "pos": "noun",
+    "def": "A person who works on a ship.",
+    "sentence": "\u201cThe sailor tied a strong knot.\u201d"
+   },
+   {
+    "word": "science",
+    "pos": "noun",
+    "def": "The study of the natural world through observing and testing.",
+    "sentence": "\u201cWe grew crystals in science class.\u201d"
+   },
+   {
+    "word": "scramble",
+    "pos": "verb",
+    "def": "To move or climb quickly and clumsily.",
+    "sentence": "\u201cWe had to scramble up the rocky hill.\u201d"
+   },
+   {
+    "word": "signal",
+    "pos": "noun",
+    "def": "A sound or sign that gives a message.",
+    "sentence": "\u201cThe whistle was the signal to start.\u201d"
+   },
+   {
+    "word": "solid",
+    "pos": "adjective",
+    "def": "Firm and hard; not liquid or gas.",
+    "sentence": "\u201cIce is water in solid form.\u201d"
+   },
+   {
+    "word": "stomach",
+    "pos": "noun",
+    "def": "The part of the body where food goes after you swallow it.",
+    "sentence": "\u201cMy stomach growled before lunch.\u201d"
+   },
+   {
+    "word": "thirsty",
+    "pos": "adjective",
+    "def": "Needing something to drink.",
+    "sentence": "\u201cI was thirsty after the long hike.\u201d"
+   },
+   {
+    "word": "tongue",
+    "pos": "noun",
+    "def": "The soft part inside your mouth used for tasting and talking.",
+    "sentence": "\u201cThe frog caught a fly with its tongue.\u201d"
+   },
+   {
+    "word": "weird",
+    "pos": "adjective",
+    "def": "Very strange or unusual.",
+    "sentence": "\u201cWe heard a weird noise in the attic.\u201d"
+   }
+  ],
+  "challenge": [
+   {
+    "word": "accomplish",
+    "pos": "verb",
+    "def": "To finish something successfully.",
+    "sentence": "\u201cYou can accomplish anything if you practice.\u201d"
+   },
+   {
+    "word": "ambulance",
+    "pos": "noun",
+    "def": "A vehicle that takes sick or hurt people to the hospital.",
+    "sentence": "\u201cThe ambulance raced down the street.\u201d"
+   },
+   {
+    "word": "avalanche",
+    "pos": "noun",
+    "def": "A large amount of snow sliding quickly down a mountain.",
+    "sentence": "\u201cSkiers must watch out for an avalanche.\u201d"
+   },
+   {
+    "word": "biography",
+    "pos": "noun",
+    "def": "The story of a real person's life written by someone else.",
+    "sentence": "\u201cI read a biography of Marie Curie.\u201d"
+   },
+   {
+    "word": "boundary",
+    "pos": "noun",
+    "def": "A line that marks the edge of an area.",
+    "sentence": "\u201cThe fence marks the boundary of the farm.\u201d"
+   },
+   {
+    "word": "cafeteria",
+    "pos": "noun",
+    "def": "A place where people choose food and eat together.",
+    "sentence": "\u201cWe eat lunch in the cafeteria.\u201d"
+   },
+   {
+    "word": "cinnamon",
+    "pos": "noun",
+    "def": "A sweet brown spice made from tree bark.",
+    "sentence": "\u201cMom sprinkled cinnamon on the rice pudding.\u201d"
+   },
+   {
+    "word": "courageous",
+    "pos": "adjective",
+    "def": "Brave; not afraid of danger.",
+    "sentence": "\u201cThe courageous girl stood up for her friend.\u201d"
+   },
+   {
+    "word": "dictionary",
+    "pos": "noun",
+    "def": "A book that lists words and their meanings.",
+    "sentence": "\u201cLook up the word in the dictionary.\u201d"
+   },
+   {
+    "word": "encyclopedia",
+    "pos": "noun",
+    "def": "A book or set of books with facts about many subjects.",
+    "sentence": "\u201cThe encyclopedia has a page about volcanoes.\u201d"
+   },
+   {
+    "word": "environment",
+    "pos": "noun",
+    "def": "The natural world around us.",
+    "sentence": "\u201cRecycling helps protect the environment.\u201d"
+   },
+   {
+    "word": "experiment",
+    "pos": "noun",
+    "def": "A test done to discover something.",
+    "sentence": "\u201cOur experiment showed that plants need light.\u201d"
+   },
+   {
+    "word": "extraordinary",
+    "pos": "adjective",
+    "def": "Very unusual or remarkable.",
+    "sentence": "\u201cThe magician did an extraordinary trick.\u201d"
+   },
+   {
+    "word": "government",
+    "pos": "noun",
+    "def": "The group of people who run a country or city.",
+    "sentence": "\u201cThe government built a new school.\u201d"
+   },
+   {
+    "word": "hibernate",
+    "pos": "verb",
+    "def": "To sleep through the winter.",
+    "sentence": "\u201cBears hibernate in caves.\u201d"
+   },
+   {
+    "word": "hurricane",
+    "pos": "noun",
+    "def": "A very strong storm with powerful winds.",
+    "sentence": "\u201cThe hurricane flooded the coast.\u201d"
+   },
+   {
+    "word": "independent",
+    "pos": "adjective",
+    "def": "Free; not needing others to do things.",
+    "sentence": "\u201cShe is independent and walks to school alone.\u201d"
+   },
+   {
+    "word": "invisible",
+    "pos": "adjective",
+    "def": "Not able to be seen.",
+    "sentence": "\u201cAir is invisible.\u201d"
+   },
+   {
+    "word": "kangaroo",
+    "pos": "noun",
+    "def": "An Australian animal that hops and carries its baby in a pouch.",
+    "sentence": "\u201cThe kangaroo hopped across the field.\u201d"
+   },
+   {
+    "word": "laboratory",
+    "pos": "noun",
+    "def": "A room where scientists do experiments.",
+    "sentence": "\u201cThe scientist works in a laboratory.\u201d"
+   },
+   {
+    "word": "microscope",
+    "pos": "noun",
+    "def": "A tool that makes tiny things look much bigger.",
+    "sentence": "\u201cWe looked at an onion skin under the microscope.\u201d"
+   },
+   {
+    "word": "mosquito",
+    "pos": "noun",
+    "def": "A small flying insect that bites.",
+    "sentence": "\u201cA mosquito bit me on the arm.\u201d"
+   },
+   {
+    "word": "opportunity",
+    "pos": "noun",
+    "def": "A good chance to do something.",
+    "sentence": "\u201cThe trip is a great opportunity to learn.\u201d"
+   },
+   {
+    "word": "orchestra",
+    "pos": "noun",
+    "def": "A large group of musicians who play together.",
+    "sentence": "\u201cThe orchestra played a beautiful symphony.\u201d"
+   },
+   {
+    "word": "parachute",
+    "pos": "noun",
+    "def": "A large cloth that helps a person fall slowly through the air.",
+    "sentence": "\u201cThe skydiver opened her parachute.\u201d"
+   },
+   {
+    "word": "pharmacy",
+    "pos": "noun",
+    "def": "A store where medicines are sold.",
+    "sentence": "\u201cWe picked up cough syrup at the pharmacy.\u201d"
+   },
+   {
+    "word": "rhinoceros",
+    "pos": "noun",
+    "def": "A large, thick-skinned animal with one or two horns on its nose.",
+    "sentence": "\u201cThe rhinoceros drank from the water hole.\u201d"
+   },
+   {
+    "word": "temperature",
+    "pos": "noun",
+    "def": "How hot or cold something is.",
+    "sentence": "\u201cThe temperature dropped below zero.\u201d"
+   },
+   {
+    "word": "vocabulary",
+    "pos": "noun",
+    "def": "All the words a person knows.",
+    "sentence": "\u201cReading helps grow your vocabulary.\u201d"
+   },
+   {
+    "word": "Wednesday",
+    "pos": "noun",
+    "def": "The day of the week after Tuesday.",
+    "sentence": "\u201cWe have art class every Wednesday.\u201d"
+   }
+  ]
+ },
+ "5": {
+  "core": [
+   {
+    "word": "abolish",
+    "pos": "verb",
+    "def": "To officially end a law or practice.",
+    "sentence": "\u201cMany countries worked to abolish slavery.\u201d"
+   },
+   {
+    "word": "absorb",
+    "pos": "verb",
+    "def": "To soak up.",
+    "sentence": "\u201cA sponge can absorb a lot of water.\u201d"
+   },
+   {
+    "word": "accurate",
+    "pos": "adjective",
+    "def": "Correct and exact; without mistakes.",
+    "sentence": "\u201cMake sure your measurements are accurate.\u201d"
+   },
+   {
+    "word": "acquire",
+    "pos": "verb",
+    "def": "To get or gain something.",
+    "sentence": "\u201cYou acquire new skills through practice.\u201d"
+   },
+   {
+    "word": "adjust",
+    "pos": "verb",
+    "def": "To change something slightly to make it fit or work better.",
+    "sentence": "\u201cAdjust the seat so your feet reach the pedals.\u201d"
+   },
+   {
+    "word": "admire",
+    "pos": "verb",
+    "def": "To look up to or think highly of someone.",
+    "sentence": "\u201cI admire my aunt because she is so kind.\u201d"
+   },
+   {
+    "word": "allergy",
+    "pos": "noun",
+    "def": "A reaction of the body to something like food, dust, or pollen.",
+    "sentence": "\u201cHe has an allergy to peanuts.\u201d"
+   },
+   {
+    "word": "analyze",
+    "pos": "verb",
+    "def": "To study something closely to understand it.",
+    "sentence": "\u201cScientists analyze the data from the experiment.\u201d"
+   },
+   {
+    "word": "annual",
+    "pos": "adjective",
+    "def": "Happening once every year.",
+    "sentence": "\u201cOur annual school fair is in June.\u201d"
+   },
+   {
+    "word": "antique",
+    "pos": "noun",
+    "def": "An old object that is valuable because of its age.",
+    "sentence": "\u201cThe clock in the hall is an antique.\u201d"
+   },
+   {
+    "word": "approach",
+    "pos": "verb",
+    "def": "To come near or nearer.",
+    "sentence": "\u201cApproach the stage when your name is called.\u201d"
+   },
+   {
+    "word": "assemble",
+    "pos": "verb",
+    "def": "To put together or gather.",
+    "sentence": "\u201cWe had to assemble the new bookshelf.\u201d"
+   },
+   {
+    "word": "astonish",
+    "pos": "verb",
+    "def": "To surprise greatly.",
+    "sentence": "\u201cThe magician's tricks will astonish you.\u201d"
+   },
+   {
+    "word": "barrier",
+    "pos": "noun",
+    "def": "Something that blocks the way.",
+    "sentence": "\u201cA barrier kept the crowd off the field.\u201d"
+   },
+   {
+    "word": "behavior",
+    "pos": "noun",
+    "def": "The way someone acts.",
+    "sentence": "\u201cThe class was praised for its good behavior.\u201d"
+   },
+   {
+    "word": "benefit",
+    "pos": "noun",
+    "def": "Something that helps or gives an advantage.",
+    "sentence": "\u201cOne benefit of reading is a bigger vocabulary.\u201d"
+   },
+   {
+    "word": "blizzard",
+    "pos": "noun",
+    "def": "A heavy snowstorm with strong winds.",
+    "sentence": "\u201cThe blizzard closed all the roads.\u201d"
+   },
+   {
+    "word": "campaign",
+    "pos": "noun",
+    "def": "A planned set of activities to reach a goal.",
+    "sentence": "\u201cOur class started a campaign to recycle more.\u201d"
+   },
+   {
+    "word": "cautious",
+    "pos": "adjective",
+    "def": "Careful to avoid danger or mistakes.",
+    "sentence": "\u201cBe cautious when crossing the busy street.\u201d"
+   },
+   {
+    "word": "ceremony",
+    "pos": "noun",
+    "def": "A formal event to mark a special occasion.",
+    "sentence": "\u201cThe award ceremony will be held in the gym.\u201d"
+   },
+   {
+    "word": "character",
+    "pos": "noun",
+    "def": "A person or animal in a story; also a person's qualities.",
+    "sentence": "\u201cThe main character in the book is a brave mouse.\u201d"
+   },
+   {
+    "word": "column",
+    "pos": "noun",
+    "def": "A tall pillar; also a vertical line of items.",
+    "sentence": "\u201cThe Parthenon has many marble columns.\u201d"
+   },
+   {
+    "word": "combine",
+    "pos": "verb",
+    "def": "To join or mix together.",
+    "sentence": "\u201cCombine the flour and sugar in a bowl.\u201d"
+   },
+   {
+    "word": "conclude",
+    "pos": "verb",
+    "def": "To bring to an end; or to decide after thinking.",
+    "sentence": "\u201cWe will conclude the show with a song.\u201d"
+   },
+   {
+    "word": "confident",
+    "pos": "adjective",
+    "def": "Sure of yourself and your abilities.",
+    "sentence": "\u201cShe felt confident before the spelling bee.\u201d"
+   },
+   {
+    "word": "construct",
+    "pos": "verb",
+    "def": "To build.",
+    "sentence": "\u201cWorkers will construct a new playground.\u201d"
+   },
+   {
+    "word": "contrast",
+    "pos": "noun",
+    "def": "A clear difference between two things.",
+    "sentence": "\u201cThere is a big contrast between summer and winter here.\u201d"
+   },
+   {
+    "word": "courtesy",
+    "pos": "noun",
+    "def": "Polite and respectful behavior.",
+    "sentence": "\u201cHolding the door open is a simple courtesy.\u201d"
+   },
+   {
+    "word": "debate",
+    "pos": "noun",
+    "def": "A discussion between people with different opinions.",
+    "sentence": "\u201cOur class held a debate about homework.\u201d"
+   },
+   {
+    "word": "decimal",
+    "pos": "noun",
+    "def": "A number written with a point, like 2.5.",
+    "sentence": "\u201cWrite the fraction as a decimal.\u201d"
+   },
+   {
+    "word": "dedicate",
+    "pos": "verb",
+    "def": "To give your time or effort to something.",
+    "sentence": "\u201cShe will dedicate her summer to learning guitar.\u201d"
+   },
+   {
+    "word": "delicate",
+    "pos": "adjective",
+    "def": "Easily broken or damaged.",
+    "sentence": "\u201cBe careful with the delicate glass ornament.\u201d"
+   },
+   {
+    "word": "democracy",
+    "pos": "noun",
+    "def": "A government in which people vote for their leaders.",
+    "sentence": "\u201cDemocracy was born in ancient Athens.\u201d"
+   },
+   {
+    "word": "descend",
+    "pos": "verb",
+    "def": "To move down.",
+    "sentence": "\u201cThe plane began to descend toward the airport.\u201d"
+   },
+   {
+    "word": "devour",
+    "pos": "verb",
+    "def": "To eat quickly and hungrily.",
+    "sentence": "\u201cThe hungry kids will devour the pizza.\u201d"
+   },
+   {
+    "word": "distant",
+    "pos": "adjective",
+    "def": "Far away.",
+    "sentence": "\u201cWe could see a distant island on the horizon.\u201d"
+   },
+   {
+    "word": "drought",
+    "pos": "noun",
+    "def": "A long period with little or no rain.",
+    "sentence": "\u201cThe drought dried up the farmer's crops.\u201d"
+   },
+   {
+    "word": "emerge",
+    "pos": "verb",
+    "def": "To come out into view.",
+    "sentence": "\u201cThe butterfly will emerge from its cocoon.\u201d"
+   },
+   {
+    "word": "essential",
+    "pos": "adjective",
+    "def": "Absolutely necessary.",
+    "sentence": "\u201cWater is essential for life.\u201d"
+   },
+   {
+    "word": "evidence",
+    "pos": "noun",
+    "def": "Facts or signs that show something is true.",
+    "sentence": "\u201cThe muddy footprints were evidence that the dog came inside.\u201d"
+   },
+   {
+    "word": "exhausted",
+    "pos": "adjective",
+    "def": "Very, very tired.",
+    "sentence": "\u201cWe were exhausted after the long hike.\u201d"
+   },
+   {
+    "word": "fascinate",
+    "pos": "verb",
+    "def": "To hold someone's interest strongly.",
+    "sentence": "\u201cStars and planets fascinate my little sister.\u201d"
+   },
+   {
+    "word": "fragile",
+    "pos": "adjective",
+    "def": "Easily broken.",
+    "sentence": "\u201cThe box was marked fragile.\u201d"
+   },
+   {
+    "word": "frequent",
+    "pos": "adjective",
+    "def": "Happening often.",
+    "sentence": "\u201cWe take frequent trips to the beach.\u201d"
+   },
+   {
+    "word": "gesture",
+    "pos": "noun",
+    "def": "A movement of the hands or body that shows a meaning.",
+    "sentence": "\u201cWaving is a friendly gesture.\u201d"
+   },
+   {
+    "word": "glimpse",
+    "pos": "noun",
+    "def": "A quick look.",
+    "sentence": "\u201cI caught a glimpse of a dolphin.\u201d"
+   },
+   {
+    "word": "grateful",
+    "pos": "adjective",
+    "def": "Thankful.",
+    "sentence": "\u201cI am grateful for my friends.\u201d"
+   },
+   {
+    "word": "habitat",
+    "pos": "noun",
+    "def": "The natural home of a plant or animal.",
+    "sentence": "\u201cThe wetland is a habitat for many birds.\u201d"
+   },
+   {
+    "word": "hesitate",
+    "pos": "verb",
+    "def": "To pause before doing something because you are unsure.",
+    "sentence": "\u201cDon't hesitate to ask for help.\u201d"
+   },
+   {
+    "word": "identical",
+    "pos": "adjective",
+    "def": "Exactly the same.",
+    "sentence": "\u201cThe twins wore identical shirts.\u201d"
+   },
+   {
+    "word": "illustrate",
+    "pos": "verb",
+    "def": "To draw pictures for a book; or to explain with examples.",
+    "sentence": "\u201cShe will illustrate the class storybook.\u201d"
+   },
+   {
+    "word": "immense",
+    "pos": "adjective",
+    "def": "Extremely large.",
+    "sentence": "\u201cThe whale was immense.\u201d"
+   },
+   {
+    "word": "ingredient",
+    "pos": "noun",
+    "def": "One of the foods or items used to make a recipe.",
+    "sentence": "\u201cOlive oil is the main ingredient in this dish.\u201d"
+   },
+   {
+    "word": "journal",
+    "pos": "noun",
+    "def": "A book where you write about your thoughts or experiences.",
+    "sentence": "\u201cI write in my journal every night.\u201d"
+   },
+   {
+    "word": "legend",
+    "pos": "noun",
+    "def": "An old story that may or may not be true.",
+    "sentence": "\u201cThe legend tells of a hero who defeated a monster.\u201d"
+   },
+   {
+    "word": "luxury",
+    "pos": "noun",
+    "def": "Something expensive that you enjoy but do not need.",
+    "sentence": "\u201cA hot bath felt like a luxury after camping.\u201d"
+   },
+   {
+    "word": "marvelous",
+    "pos": "adjective",
+    "def": "Wonderful; amazing.",
+    "sentence": "\u201cThe fireworks were marvelous.\u201d"
+   },
+   {
+    "word": "migrate",
+    "pos": "verb",
+    "def": "To move from one place to another, often with the seasons.",
+    "sentence": "\u201cStorks migrate south for the winter.\u201d"
+   },
+   {
+    "word": "miniature",
+    "pos": "adjective",
+    "def": "Very small; a tiny copy of something.",
+    "sentence": "\u201cHe built a miniature train set.\u201d"
+   },
+   {
+    "word": "moisture",
+    "pos": "noun",
+    "def": "A small amount of water or wetness.",
+    "sentence": "\u201cThe plant needs moisture in the soil.\u201d"
+   },
+   {
+    "word": "nuisance",
+    "pos": "noun",
+    "def": "Something or someone that is annoying.",
+    "sentence": "\u201cThe buzzing fly was a nuisance.\u201d"
+   },
+   {
+    "word": "numerous",
+    "pos": "adjective",
+    "def": "Very many.",
+    "sentence": "\u201cThere are numerous islands in the Aegean Sea.\u201d"
+   },
+   {
+    "word": "observe",
+    "pos": "verb",
+    "def": "To watch carefully.",
+    "sentence": "\u201cWe observe the birds through binoculars.\u201d"
+   },
+   {
+    "word": "obstacle",
+    "pos": "noun",
+    "def": "Something that stands in your way.",
+    "sentence": "\u201cThe fallen tree was an obstacle on the path.\u201d"
+   },
+   {
+    "word": "peculiar",
+    "pos": "adjective",
+    "def": "Strange or unusual.",
+    "sentence": "\u201cThe soup had a peculiar smell.\u201d"
+   },
+   {
+    "word": "persuade",
+    "pos": "verb",
+    "def": "To convince someone to do or believe something.",
+    "sentence": "\u201cI tried to persuade my parents to get a puppy.\u201d"
+   },
+   {
+    "word": "portion",
+    "pos": "noun",
+    "def": "A part or share of something.",
+    "sentence": "\u201cEach person got a portion of the cake.\u201d"
+   },
+   {
+    "word": "precious",
+    "pos": "adjective",
+    "def": "Very valuable or loved.",
+    "sentence": "\u201cThese old photos are precious to my family.\u201d"
+   },
+   {
+    "word": "rehearse",
+    "pos": "verb",
+    "def": "To practice for a performance.",
+    "sentence": "\u201cWe rehearse the play every afternoon.\u201d"
+   },
+   {
+    "word": "reluctant",
+    "pos": "adjective",
+    "def": "Not wanting to do something.",
+    "sentence": "\u201cHe was reluctant to jump into the cold water.\u201d"
+   },
+   {
+    "word": "scarce",
+    "pos": "adjective",
+    "def": "Hard to find; not enough.",
+    "sentence": "\u201cWater is scarce in the desert.\u201d"
+   },
+   {
+    "word": "scenery",
+    "pos": "noun",
+    "def": "The natural features of a place, such as mountains and trees.",
+    "sentence": "\u201cThe scenery on the drive was beautiful.\u201d"
+   },
+   {
+    "word": "schedule",
+    "pos": "noun",
+    "def": "A plan that lists times for activities.",
+    "sentence": "\u201cCheck the schedule for the bus times.\u201d"
+   },
+   {
+    "word": "sincere",
+    "pos": "adjective",
+    "def": "Honest and truly meant.",
+    "sentence": "\u201cPlease accept my sincere apology.\u201d"
+   },
+   {
+    "word": "souvenir",
+    "pos": "noun",
+    "def": "Something you keep to remember a place or event.",
+    "sentence": "\u201cI bought a small boat as a souvenir.\u201d"
+   },
+   {
+    "word": "sufficient",
+    "pos": "adjective",
+    "def": "Enough.",
+    "sentence": "\u201cWe have sufficient food for the trip.\u201d"
+   },
+   {
+    "word": "symbol",
+    "pos": "noun",
+    "def": "A sign or object that stands for something else.",
+    "sentence": "\u201cThe olive branch is a symbol of peace.\u201d"
+   },
+   {
+    "word": "tremendous",
+    "pos": "adjective",
+    "def": "Very great in size or amount.",
+    "sentence": "\u201cThe team made a tremendous effort.\u201d"
+   },
+   {
+    "word": "vacant",
+    "pos": "adjective",
+    "def": "Empty; not being used.",
+    "sentence": "\u201cThe house next door is vacant.\u201d"
+   },
+   {
+    "word": "vibrant",
+    "pos": "adjective",
+    "def": "Bright, lively, and full of energy.",
+    "sentence": "\u201cThe market was full of vibrant colors.\u201d"
+   }
+  ],
+  "challenge": [
+   {
+    "word": "acquaintance",
+    "pos": "noun",
+    "def": "A person you know a little but who is not a close friend.",
+    "sentence": "\u201cHe is an acquaintance from my swim class.\u201d"
+   },
+   {
+    "word": "amateur",
+    "pos": "noun",
+    "def": "A person who does something for fun, not as a job.",
+    "sentence": "\u201cShe is an amateur photographer.\u201d"
+   },
+   {
+    "word": "anonymous",
+    "pos": "adjective",
+    "def": "Written or done by someone whose name is not known.",
+    "sentence": "\u201cAn anonymous donor gave books to the library.\u201d"
+   },
+   {
+    "word": "bouquet",
+    "pos": "noun",
+    "def": "A bunch of flowers arranged together.",
+    "sentence": "\u201cWe gave the teacher a bouquet of roses.\u201d"
+   },
+   {
+    "word": "camouflage",
+    "pos": "noun",
+    "def": "Colors or patterns that help something blend in with its surroundings.",
+    "sentence": "\u201cThe chameleon uses camouflage to hide.\u201d"
+   },
+   {
+    "word": "catastrophe",
+    "pos": "noun",
+    "def": "A sudden disaster causing great damage.",
+    "sentence": "\u201cThe earthquake was a catastrophe for the city.\u201d"
+   },
+   {
+    "word": "chandelier",
+    "pos": "noun",
+    "def": "A decorative hanging light with many branches.",
+    "sentence": "\u201cA crystal chandelier hung in the ballroom.\u201d"
+   },
+   {
+    "word": "colonel",
+    "pos": "noun",
+    "def": "A high-ranking officer in the army.",
+    "sentence": "\u201cThe colonel saluted the troops.\u201d"
+   },
+   {
+    "word": "conscience",
+    "pos": "noun",
+    "def": "The inner sense of right and wrong.",
+    "sentence": "\u201cMy conscience told me to return the wallet.\u201d"
+   },
+   {
+    "word": "dilemma",
+    "pos": "noun",
+    "def": "A situation in which you must make a hard choice.",
+    "sentence": "\u201cChoosing between the two parties was a dilemma.\u201d"
+   },
+   {
+    "word": "embarrass",
+    "pos": "verb",
+    "def": "To make someone feel awkward or ashamed.",
+    "sentence": "\u201cPlease don't embarrass me in front of my friends.\u201d"
+   },
+   {
+    "word": "exaggerate",
+    "pos": "verb",
+    "def": "To make something seem bigger or more important than it is.",
+    "sentence": "\u201cHe likes to exaggerate the size of the fish he caught.\u201d"
+   },
+   {
+    "word": "fluorescent",
+    "pos": "adjective",
+    "def": "Glowing with very bright color or light.",
+    "sentence": "\u201cThe runners wore fluorescent vests.\u201d"
+   },
+   {
+    "word": "guarantee",
+    "pos": "noun",
+    "def": "A promise that something will happen or work.",
+    "sentence": "\u201cThe toaster came with a one-year guarantee.\u201d"
+   },
+   {
+    "word": "hygiene",
+    "pos": "noun",
+    "def": "Keeping yourself and your surroundings clean to stay healthy.",
+    "sentence": "\u201cWashing your hands is good hygiene.\u201d"
+   },
+   {
+    "word": "hypothesis",
+    "pos": "noun",
+    "def": "An idea that can be tested in an experiment.",
+    "sentence": "\u201cOur hypothesis was that warm water melts ice faster.\u201d"
+   },
+   {
+    "word": "immediately",
+    "pos": "adverb",
+    "def": "Right away; at once.",
+    "sentence": "\u201cCome inside immediately, it's starting to rain.\u201d"
+   },
+   {
+    "word": "lieutenant",
+    "pos": "noun",
+    "def": "An officer in the army, navy, or police.",
+    "sentence": "\u201cThe lieutenant gave the orders.\u201d"
+   },
+   {
+    "word": "maneuver",
+    "pos": "verb",
+    "def": "To move skillfully or carefully.",
+    "sentence": "\u201cThe driver had to maneuver through the narrow street.\u201d"
+   },
+   {
+    "word": "mischievous",
+    "pos": "adjective",
+    "def": "Playful in a way that causes small trouble.",
+    "sentence": "\u201cThe mischievous puppy hid my shoe.\u201d"
+   },
+   {
+    "word": "necessary",
+    "pos": "adjective",
+    "def": "Needed; required.",
+    "sentence": "\u201cA passport is necessary to travel abroad.\u201d"
+   },
+   {
+    "word": "occasion",
+    "pos": "noun",
+    "def": "A special event or time.",
+    "sentence": "\u201cGraduation is a happy occasion.\u201d"
+   },
+   {
+    "word": "parliament",
+    "pos": "noun",
+    "def": "A group of elected people who make a country's laws.",
+    "sentence": "\u201cThe Greek Parliament meets in Athens.\u201d"
+   },
+   {
+    "word": "pneumonia",
+    "pos": "noun",
+    "def": "A serious illness that affects the lungs.",
+    "sentence": "\u201cMy grandfather recovered from pneumonia.\u201d"
+   },
+   {
+    "word": "privilege",
+    "pos": "noun",
+    "def": "A special right or advantage.",
+    "sentence": "\u201cIt is a privilege to represent our school.\u201d"
+   },
+   {
+    "word": "questionnaire",
+    "pos": "noun",
+    "def": "A set of written questions used to gather information.",
+    "sentence": "\u201cPlease fill out the questionnaire.\u201d"
+   },
+   {
+    "word": "rhythm",
+    "pos": "noun",
+    "def": "A regular, repeated pattern of sounds or beats.",
+    "sentence": "\u201cClap your hands to the rhythm of the music.\u201d"
+   },
+   {
+    "word": "silhouette",
+    "pos": "noun",
+    "def": "A dark outline of something against a lighter background.",
+    "sentence": "\u201cWe saw the silhouette of a castle at sunset.\u201d"
+   },
+   {
+    "word": "sophisticated",
+    "pos": "adjective",
+    "def": "Complex and advanced; or elegant and experienced.",
+    "sentence": "\u201cThe robot uses sophisticated technology.\u201d"
+   },
+   {
+    "word": "thermometer",
+    "pos": "noun",
+    "def": "A tool that measures temperature.",
+    "sentence": "\u201cThe thermometer showed I had a fever.\u201d"
+   }
+  ]
+ },
+ "6": {
+  "core": [
+   {
+    "word": "abundance",
+    "pos": "noun",
+    "def": "A very large amount of something.",
+    "sentence": "\u201cThe orchard had an abundance of figs this year.\u201d"
+   },
+   {
+    "word": "adolescent",
+    "pos": "noun",
+    "def": "A young person between childhood and adulthood.",
+    "sentence": "\u201cThe book is written for adolescent readers.\u201d"
+   },
+   {
+    "word": "aggressive",
+    "pos": "adjective",
+    "def": "Ready to attack or argue; very forceful.",
+    "sentence": "\u201cThe goose became aggressive when we got close.\u201d"
+   },
+   {
+    "word": "alliance",
+    "pos": "noun",
+    "def": "An agreement between groups to work together.",
+    "sentence": "\u201cThe two teams formed an alliance for the project.\u201d"
+   },
+   {
+    "word": "ambition",
+    "pos": "noun",
+    "def": "A strong wish to achieve something.",
+    "sentence": "\u201cHer ambition is to become a doctor.\u201d"
+   },
+   {
+    "word": "analysis",
+    "pos": "noun",
+    "def": "A careful study of something to understand it.",
+    "sentence": "\u201cOur analysis showed that sales doubled.\u201d"
+   },
+   {
+    "word": "apparent",
+    "pos": "adjective",
+    "def": "Clearly seen or understood.",
+    "sentence": "\u201cIt was apparent that he had practiced a lot.\u201d"
+   },
+   {
+    "word": "appetite",
+    "pos": "noun",
+    "def": "The desire to eat.",
+    "sentence": "\u201cSwimming gives me a big appetite.\u201d"
+   },
+   {
+    "word": "architect",
+    "pos": "noun",
+    "def": "A person who designs buildings.",
+    "sentence": "\u201cThe architect drew plans for the new library.\u201d"
+   },
+   {
+    "word": "authentic",
+    "pos": "adjective",
+    "def": "Real; not fake.",
+    "sentence": "\u201cThis is an authentic ancient coin.\u201d"
+   },
+   {
+    "word": "benevolent",
+    "pos": "adjective",
+    "def": "Kind and generous.",
+    "sentence": "\u201cThe benevolent king shared his food with the poor.\u201d"
+   },
+   {
+    "word": "bizarre",
+    "pos": "adjective",
+    "def": "Very strange or odd.",
+    "sentence": "\u201cHe wore a bizarre hat with feathers and bells.\u201d"
+   },
+   {
+    "word": "boisterous",
+    "pos": "adjective",
+    "def": "Noisy, energetic, and cheerful.",
+    "sentence": "\u201cThe boisterous crowd cheered for the team.\u201d"
+   },
+   {
+    "word": "calamity",
+    "pos": "noun",
+    "def": "An event that causes great damage or suffering.",
+    "sentence": "\u201cThe flood was a calamity for the village.\u201d"
+   },
+   {
+    "word": "candidate",
+    "pos": "noun",
+    "def": "A person who is trying to be chosen for a job or position.",
+    "sentence": "\u201cEach candidate gave a speech to the class.\u201d"
+   },
+   {
+    "word": "chronological",
+    "pos": "adjective",
+    "def": "Arranged in the order in which events happened.",
+    "sentence": "\u201cList the events in chronological order.\u201d"
+   },
+   {
+    "word": "circumference",
+    "pos": "noun",
+    "def": "The distance around a circle.",
+    "sentence": "\u201cMeasure the circumference of the plate.\u201d"
+   },
+   {
+    "word": "coincidence",
+    "pos": "noun",
+    "def": "Two things happening at the same time by chance.",
+    "sentence": "\u201cWhat a coincidence that we wore the same shirt!\u201d"
+   },
+   {
+    "word": "colleague",
+    "pos": "noun",
+    "def": "A person you work with.",
+    "sentence": "\u201cMy mother's colleague came to dinner.\u201d"
+   },
+   {
+    "word": "commemorate",
+    "pos": "verb",
+    "def": "To honor and remember an important person or event.",
+    "sentence": "\u201cThe statue was built to commemorate the hero.\u201d"
+   },
+   {
+    "word": "competent",
+    "pos": "adjective",
+    "def": "Having the skill to do something well.",
+    "sentence": "\u201cShe is a competent swimmer.\u201d"
+   },
+   {
+    "word": "condemn",
+    "pos": "verb",
+    "def": "To say strongly that something is wrong.",
+    "sentence": "\u201cLeaders condemn violence of every kind.\u201d"
+   },
+   {
+    "word": "controversy",
+    "pos": "noun",
+    "def": "A strong public disagreement.",
+    "sentence": "\u201cThe new rule caused a lot of controversy.\u201d"
+   },
+   {
+    "word": "correspond",
+    "pos": "verb",
+    "def": "To write letters to someone; or to match.",
+    "sentence": "\u201cI correspond with a pen pal in Canada.\u201d"
+   },
+   {
+    "word": "criticize",
+    "pos": "verb",
+    "def": "To point out faults or problems.",
+    "sentence": "\u201cIt's easy to criticize but harder to help.\u201d"
+   },
+   {
+    "word": "curriculum",
+    "pos": "noun",
+    "def": "The subjects taught in a school or course.",
+    "sentence": "\u201cCoding is now part of our curriculum.\u201d"
+   },
+   {
+    "word": "deceive",
+    "pos": "verb",
+    "def": "To make someone believe something that is not true.",
+    "sentence": "\u201cThe fox tried to deceive the crow.\u201d"
+   },
+   {
+    "word": "deficient",
+    "pos": "adjective",
+    "def": "Lacking something that is needed.",
+    "sentence": "\u201cThe soil was deficient in nutrients.\u201d"
+   },
+   {
+    "word": "descendant",
+    "pos": "noun",
+    "def": "A person related to someone who lived long ago.",
+    "sentence": "\u201cShe is a descendant of a famous sea captain.\u201d"
+   },
+   {
+    "word": "diligent",
+    "pos": "adjective",
+    "def": "Hardworking and careful.",
+    "sentence": "\u201cThe diligent student finished every assignment.\u201d"
+   },
+   {
+    "word": "dimension",
+    "pos": "noun",
+    "def": "A measurement such as length, width, or height.",
+    "sentence": "\u201cWrite down each dimension of the box.\u201d"
+   },
+   {
+    "word": "eligible",
+    "pos": "adjective",
+    "def": "Allowed or qualified to do something.",
+    "sentence": "\u201cAll students in grades 1 to 6 are eligible to compete.\u201d"
+   },
+   {
+    "word": "eloquent",
+    "pos": "adjective",
+    "def": "Able to speak or write in a clear, moving way.",
+    "sentence": "\u201cThe president gave an eloquent speech.\u201d"
+   },
+   {
+    "word": "emphasize",
+    "pos": "verb",
+    "def": "To give special importance to something.",
+    "sentence": "\u201cThe coach likes to emphasize teamwork.\u201d"
+   },
+   {
+    "word": "enthusiasm",
+    "pos": "noun",
+    "def": "Great excitement and interest.",
+    "sentence": "\u201cThe class showed great enthusiasm for the field trip.\u201d"
+   },
+   {
+    "word": "excerpt",
+    "pos": "noun",
+    "def": "A short part taken from a longer text.",
+    "sentence": "\u201cWe read an excerpt from the novel.\u201d"
+   },
+   {
+    "word": "exquisite",
+    "pos": "adjective",
+    "def": "Extremely beautiful and delicate.",
+    "sentence": "\u201cThe museum displayed exquisite gold jewelry.\u201d"
+   },
+   {
+    "word": "feasible",
+    "pos": "adjective",
+    "def": "Possible to do.",
+    "sentence": "\u201cIs it feasible to finish the project by Friday?\u201d"
+   },
+   {
+    "word": "foreign",
+    "pos": "adjective",
+    "def": "From or belonging to another country.",
+    "sentence": "\u201cLearning a foreign language opens new doors.\u201d"
+   },
+   {
+    "word": "formidable",
+    "pos": "adjective",
+    "def": "Causing fear or respect because of size or strength.",
+    "sentence": "\u201cThe champion was a formidable opponent.\u201d"
+   },
+   {
+    "word": "frivolous",
+    "pos": "adjective",
+    "def": "Silly and not serious.",
+    "sentence": "\u201cDon't waste your money on frivolous things.\u201d"
+   },
+   {
+    "word": "genuine",
+    "pos": "adjective",
+    "def": "Real and sincere.",
+    "sentence": "\u201cHer smile was genuine.\u201d"
+   },
+   {
+    "word": "hazardous",
+    "pos": "adjective",
+    "def": "Dangerous; risky.",
+    "sentence": "\u201cThe icy road was hazardous.\u201d"
+   },
+   {
+    "word": "hindrance",
+    "pos": "noun",
+    "def": "Something that makes progress difficult.",
+    "sentence": "\u201cThe heavy backpack was a hindrance on the hike.\u201d"
+   },
+   {
+    "word": "hypocrite",
+    "pos": "noun",
+    "def": "A person who says one thing but does another.",
+    "sentence": "\u201cHe felt like a hypocrite for littering after the clean- up talk.\u201d"
+   },
+   {
+    "word": "illegible",
+    "pos": "adjective",
+    "def": "Impossible or very hard to read.",
+    "sentence": "\u201cThe note was so messy it was illegible.\u201d"
+   },
+   {
+    "word": "incident",
+    "pos": "noun",
+    "def": "An event, especially an unusual or unpleasant one.",
+    "sentence": "\u201cThe teacher reported the incident on the playground.\u201d"
+   },
+   {
+    "word": "indispensable",
+    "pos": "adjective",
+    "def": "Absolutely necessary.",
+    "sentence": "\u201cA good dictionary is indispensable for a speller.\u201d"
+   },
+   {
+    "word": "inevitable",
+    "pos": "adjective",
+    "def": "Certain to happen.",
+    "sentence": "\u201cWith those dark clouds, rain seemed inevitable.\u201d"
+   },
+   {
+    "word": "jeopardy",
+    "pos": "noun",
+    "def": "Danger of loss or harm.",
+    "sentence": "\u201cThe storm put the boat in jeopardy.\u201d"
+   },
+   {
+    "word": "leisure",
+    "pos": "noun",
+    "def": "Free time when you can relax.",
+    "sentence": "\u201cIn my leisure time, I like to paint.\u201d"
+   },
+   {
+    "word": "maintenance",
+    "pos": "noun",
+    "def": "The work of keeping something in good condition.",
+    "sentence": "\u201cThe pool is closed for maintenance.\u201d"
+   },
+   {
+    "word": "meticulous",
+    "pos": "adjective",
+    "def": "Very careful about every small detail.",
+    "sentence": "\u201cShe is meticulous about her handwriting.\u201d"
+   },
+   {
+    "word": "mediocre",
+    "pos": "adjective",
+    "def": "Only average; not very good.",
+    "sentence": "\u201cThe food was mediocre, but the view was amazing.\u201d"
+   },
+   {
+    "word": "negotiate",
+    "pos": "verb",
+    "def": "To discuss something in order to reach an agreement.",
+    "sentence": "\u201cThe two sides met to negotiate a deal.\u201d"
+   },
+   {
+    "word": "noticeable",
+    "pos": "adjective",
+    "def": "Easy to see or notice.",
+    "sentence": "\u201cThere was a noticeable change in his confidence.\u201d"
+   },
+   {
+    "word": "obsolete",
+    "pos": "adjective",
+    "def": "No longer used; out of date.",
+    "sentence": "\u201cFloppy disks are now obsolete.\u201d"
+   },
+   {
+    "word": "omission",
+    "pos": "noun",
+    "def": "Something that has been left out.",
+    "sentence": "\u201cThe omission of one letter made the word wrong.\u201d"
+   },
+   {
+    "word": "perseverance",
+    "pos": "noun",
+    "def": "Continuing to try even when things are hard.",
+    "sentence": "\u201cHer perseverance helped her win the race.\u201d"
+   },
+   {
+    "word": "phenomenon",
+    "pos": "noun",
+    "def": "A fact or event that can be observed, often a remarkable one.",
+    "sentence": "\u201cA solar eclipse is an amazing phenomenon.\u201d"
+   },
+   {
+    "word": "plausible",
+    "pos": "adjective",
+    "def": "Seeming reasonable or possibly true.",
+    "sentence": "\u201cHis excuse was plausible, so the teacher believed him.\u201d"
+   },
+   {
+    "word": "precipitation",
+    "pos": "noun",
+    "def": "Water that falls from the sky as rain, snow, sleet, or hail.",
+    "sentence": "\u201cThe forecast calls for heavy precipitation.\u201d"
+   },
+   {
+    "word": "prejudice",
+    "pos": "noun",
+    "def": "An unfair opinion formed without knowing the facts.",
+    "sentence": "\u201cWe should judge people by their actions, not by prejudice.\u201d"
+   },
+   {
+    "word": "pursue",
+    "pos": "verb",
+    "def": "To follow or chase; to work toward a goal.",
+    "sentence": "\u201cShe plans to pursue a career in music.\u201d"
+   },
+   {
+    "word": "recommend",
+    "pos": "verb",
+    "def": "To suggest something as good or suitable.",
+    "sentence": "\u201cI recommend this book to everyone.\u201d"
+   },
+   {
+    "word": "reminisce",
+    "pos": "verb",
+    "def": "To talk or think about pleasant past experiences.",
+    "sentence": "\u201cMy grandparents love to reminisce about their childhood.\u201d"
+   },
+   {
+    "word": "resilient",
+    "pos": "adjective",
+    "def": "Able to recover quickly from difficulties.",
+    "sentence": "\u201cChildren are often resilient after a setback.\u201d"
+   },
+   {
+    "word": "sanctuary",
+    "pos": "noun",
+    "def": "A safe place; a protected area for animals.",
+    "sentence": "\u201cThe island is a sanctuary for sea turtles.\u201d"
+   },
+   {
+    "word": "scrutinize",
+    "pos": "verb",
+    "def": "To examine very closely.",
+    "sentence": "\u201cThe judges will scrutinize every answer.\u201d"
+   },
+   {
+    "word": "spontaneous",
+    "pos": "adjective",
+    "def": "Happening suddenly without planning.",
+    "sentence": "\u201cThe crowd broke into spontaneous applause.\u201d"
+   },
+   {
+    "word": "strenuous",
+    "pos": "adjective",
+    "def": "Needing a lot of effort or energy.",
+    "sentence": "\u201cClimbing the mountain was strenuous.\u201d"
+   },
+   {
+    "word": "subtle",
+    "pos": "adjective",
+    "def": "Not obvious; delicate or slight.",
+    "sentence": "\u201cThere is a subtle difference between the two shades of blue.\u201d"
+   },
+   {
+    "word": "superintendent",
+    "pos": "noun",
+    "def": "A person who manages a building or a school district.",
+    "sentence": "\u201cThe superintendent visited our classroom.\u201d"
+   },
+   {
+    "word": "synonym",
+    "pos": "noun",
+    "def": "A word that means the same or almost the same as another word.",
+    "sentence": "\u201c\"Happy\" is a synonym for \"glad.\"\u201d"
+   },
+   {
+    "word": "tolerance",
+    "pos": "noun",
+    "def": "Accepting people and ideas that are different from your own.",
+    "sentence": "\u201cOur school values tolerance and respect.\u201d"
+   },
+   {
+    "word": "tranquil",
+    "pos": "adjective",
+    "def": "Calm and peaceful.",
+    "sentence": "\u201cThe lake was tranquil in the early morning.\u201d"
+   },
+   {
+    "word": "unanimous",
+    "pos": "adjective",
+    "def": "Agreed on by everyone.",
+    "sentence": "\u201cThe vote to plant a garden was unanimous.\u201d"
+   },
+   {
+    "word": "vengeance",
+    "pos": "noun",
+    "def": "Punishment given to someone to get even for a wrong.",
+    "sentence": "\u201cThe villain in the story wanted vengeance.\u201d"
+   },
+   {
+    "word": "vigilant",
+    "pos": "adjective",
+    "def": "Watchful and alert for danger.",
+    "sentence": "\u201cThe lifeguard stayed vigilant all afternoon.\u201d"
+   },
+   {
+    "word": "versatile",
+    "pos": "adjective",
+    "def": "Able to do many different things well.",
+    "sentence": "\u201cShe is a versatile athlete who plays three sports.\u201d"
+   }
+  ],
+  "challenge": [
+   {
+    "word": "accommodate",
+    "pos": "verb",
+    "def": "To provide room for; to make fit.",
+    "sentence": "\u201cThe hall can accommodate three hundred guests.\u201d"
+   },
+   {
+    "word": "acquiesce",
+    "pos": "verb",
+    "def": "To accept or agree quietly without arguing.",
+    "sentence": "\u201cHe decided to acquiesce to his sister's plan.\u201d"
+   },
+   {
+    "word": "aficionado",
+    "pos": "noun",
+    "def": "A person who knows a lot about and loves a hobby or activity.",
+    "sentence": "\u201cMy uncle is a jazz aficionado.\u201d"
+   },
+   {
+    "word": "bureaucracy",
+    "pos": "noun",
+    "def": "A system with many rules and officials that can be slow.",
+    "sentence": "\u201cGetting a passport can involve a lot of bureaucracy.\u201d"
+   },
+   {
+    "word": "cantankerous",
+    "pos": "adjective",
+    "def": "Grumpy and quick to argue.",
+    "sentence": "\u201cThe cantankerous old goat butted the fence.\u201d"
+   },
+   {
+    "word": "chrysanthemum",
+    "pos": "noun",
+    "def": "A garden flower with many petals, often blooming in autumn.",
+    "sentence": "\u201cShe planted a yellow chrysanthemum by the door.\u201d"
+   },
+   {
+    "word": "conscientious",
+    "pos": "adjective",
+    "def": "Careful to do what is right and to do work well.",
+    "sentence": "\u201cHe is a conscientious student who double-checks his work.\u201d"
+   },
+   {
+    "word": "connoisseur",
+    "pos": "noun",
+    "def": "An expert judge of something, such as food or art.",
+    "sentence": "\u201cThe chef is a connoisseur of olive oil.\u201d"
+   },
+   {
+    "word": "dichotomy",
+    "pos": "noun",
+    "def": "A division into two very different or opposite parts.",
+    "sentence": "\u201cThere is a dichotomy between city life and village life.\u201d"
+   },
+   {
+    "word": "entrepreneur",
+    "pos": "noun",
+    "def": "A person who starts and runs a business.",
+    "sentence": "\u201cThe young entrepreneur opened a lemonade stand.\u201d"
+   },
+   {
+    "word": "extemporaneous",
+    "pos": "adjective",
+    "def": "Spoken or done without preparation.",
+    "sentence": "\u201cShe gave an extemporaneous speech at the ceremony.\u201d"
+   },
+   {
+    "word": "fuchsia",
+    "pos": "noun",
+    "def": "A bright purplish-pink color; also a flowering plant.",
+    "sentence": "\u201cShe painted her room fuchsia.\u201d"
+   },
+   {
+    "word": "hierarchy",
+    "pos": "noun",
+    "def": "A system in which people or things are ranked one above another.",
+    "sentence": "\u201cThe army has a strict hierarchy.\u201d"
+   },
+   {
+    "word": "idiosyncrasy",
+    "pos": "noun",
+    "def": "An unusual habit or way of behaving that is special to one person.",
+    "sentence": "\u201cHumming while he reads is his idiosyncrasy.\u201d"
+   },
+   {
+    "word": "kaleidoscope",
+    "pos": "noun",
+    "def": "A tube with mirrors and colored pieces that make changing patterns.",
+    "sentence": "\u201cI turned the kaleidoscope to see new designs.\u201d"
+   },
+   {
+    "word": "liaison",
+    "pos": "noun",
+    "def": "A person who helps two groups communicate and work together.",
+    "sentence": "\u201cThe teacher acts as a liaison between parents and the school.\u201d"
+   },
+   {
+    "word": "mnemonic",
+    "pos": "noun",
+    "def": "A trick, like a rhyme or phrase, that helps you remember something.",
+    "sentence": "\u201cWe used a mnemonic to remember the planets.\u201d"
+   },
+   {
+    "word": "onomatopoeia",
+    "pos": "noun",
+    "def": "A word that imitates the sound it describes, like buzz or splash.",
+    "sentence": "\u201c\"Sizzle\" is an example of onomatopoeia.\u201d"
+   },
+   {
+    "word": "paraphernalia",
+    "pos": "noun",
+    "def": "Equipment or items needed for an activity.",
+    "sentence": "\u201cThe garage was full of fishing paraphernalia.\u201d"
+   },
+   {
+    "word": "pharaoh",
+    "pos": "noun",
+    "def": "A ruler of ancient Egypt.",
+    "sentence": "\u201cThe pharaoh was buried in a great pyramid.\u201d"
+   },
+   {
+    "word": "playwright",
+    "pos": "noun",
+    "def": "A person who writes plays.",
+    "sentence": "\u201cSophocles was a famous ancient Greek playwright.\u201d"
+   },
+   {
+    "word": "reconnaissance",
+    "pos": "noun",
+    "def": "Exploring an area to gather information.",
+    "sentence": "\u201cThe scouts went on a reconnaissance of the trail.\u201d"
+   },
+   {
+    "word": "rendezvous",
+    "pos": "noun",
+    "def": "A planned meeting at a certain time and place.",
+    "sentence": "\u201cOur rendezvous point is the big fountain.\u201d"
+   },
+   {
+    "word": "renaissance",
+    "pos": "noun",
+    "def": "A rebirth or revival, especially of art and learning.",
+    "sentence": "\u201cThe town is having a renaissance of traditional crafts.\u201d"
+   },
+   {
+    "word": "sacrilegious",
+    "pos": "adjective",
+    "def": "Showing disrespect toward something holy.",
+    "sentence": "\u201cPainting on the temple walls would be sacrilegious.\u201d"
+   },
+   {
+    "word": "surveillance",
+    "pos": "noun",
+    "def": "Close watch kept over someone or something.",
+    "sentence": "\u201cThe bank is under video surveillance.\u201d"
+   },
+   {
+    "word": "vacuum",
+    "pos": "noun",
+    "def": "A space with no air; also a machine that cleans by suction.",
+    "sentence": "\u201cSound cannot travel through a vacuum.\u201d"
+   },
+   {
+    "word": "vicissitude",
+    "pos": "noun",
+    "def": "A change of circumstances, usually unwelcome.",
+    "sentence": "\u201cThe sailors faced every vicissitude of the stormy sea.\u201d"
+   },
+   {
+    "word": "xylophone",
+    "pos": "noun",
+    "def": "A musical instrument with wooden bars struck by mallets.",
+    "sentence": "\u201cHe played a tune on the xylophone.\u201d"
+   },
+   {
+    "word": "zucchini",
+    "pos": "noun",
+    "def": "A long green summer squash.",
+    "sentence": "\u201cWe fried zucchini slices for dinner.\u201d"
+   }
+  ]
+ },
+ "all": {
+  "impossible": [
+   {
+    "word": "antidisestablishmentarianism",
+    "pos": "noun",
+    "def": "Opposition to removing official government support from a state church.",
+    "sentence": "\u201cThe professor wrote antidisestablishmentarianism on the board, and the class gasped.\u201d"
+   },
+   {
+    "word": "pneumonoultramicroscopicsilicovolcanoconiosis",
+    "pos": "noun",
+    "def": "A lung disease caused by breathing in very fine volcanic dust; one of the longest words in English dictionaries.",
+    "sentence": "\u201cPneumonoultramicroscopicsilicovolcanoconiosis was invented to be one of the longest words in English.\u201d"
+   },
+   {
+    "word": "floccinaucinihilipilification",
+    "pos": "noun",
+    "def": "The act of judging something to be worthless.",
+    "sentence": "\u201cHis floccinaucinihilipilification of my drawing hurt my feelings.\u201d"
+   },
+   {
+    "word": "sesquipedalian",
+    "pos": "adjective",
+    "def": "Using or having very long words.",
+    "sentence": "\u201cThe sesquipedalian speaker confused his audience.\u201d"
+   },
+   {
+    "word": "logorrhea",
+    "pos": "noun",
+    "def": "Excessive and often meaningless talk.",
+    "sentence": "\u201cThe comedian's logorrhea went on for an hour.\u201d"
+   },
+   {
+    "word": "autochthonous",
+    "pos": "adjective",
+    "def": "Native to the place where it is found; indigenous.",
+    "sentence": "\u201cThe olive tree is autochthonous to the Mediterranean.\u201d"
+   },
+   {
+    "word": "appoggiatura",
+    "pos": "noun",
+    "def": "An extra ornamental note in music that leans on the main note.",
+    "sentence": "\u201cThe pianist added an appoggiatura to the melody.\u201d"
+   },
+   {
+    "word": "eudaemonic",
+    "pos": "adjective",
+    "def": "Producing happiness and well-being.",
+    "sentence": "\u201cA walk by the sea has a eudaemonic effect on me.\u201d"
+   },
+   {
+    "word": "chiaroscuro",
+    "pos": "noun",
+    "def": "The use of strong contrast between light and dark in art.",
+    "sentence": "\u201cThe painter used chiaroscuro to make the faces glow.\u201d"
+   },
+   {
+    "word": "succedaneum",
+    "pos": "noun",
+    "def": "A substitute; something used in place of another.",
+    "sentence": "\u201cHoney served as a succedaneum for sugar in the recipe.\u201d"
+   },
+   {
+    "word": "smaragdine",
+    "pos": "adjective",
+    "def": "Of a bright emerald-green color.",
+    "sentence": "\u201cThe smaragdine waters of the bay sparkled.\u201d"
+   },
+   {
+    "word": "guetapens",
+    "pos": "noun",
+    "def": "An ambush, snare, or trap.",
+    "sentence": "\u201cThe knights rode straight into a guetapens.\u201d"
+   },
+   {
+    "word": "cymotrichous",
+    "pos": "adjective",
+    "def": "Having wavy hair.",
+    "sentence": "\u201cThe cymotrichous girl tied her hair in a ribbon.\u201d"
+   },
+   {
+    "word": "Weltschmerz",
+    "pos": "noun",
+    "def": "A feeling of sadness about the state of the world.",
+    "sentence": "\u201cThe poet's verses were full of Weltschmerz.\u201d"
+   },
+   {
+    "word": "prospicience",
+    "pos": "noun",
+    "def": "The act of looking forward; foresight.",
+    "sentence": "\u201cThanks to her prospicience, we packed umbrellas.\u201d"
+   },
+   {
+    "word": "stromuhr",
+    "pos": "noun",
+    "def": "An instrument for measuring how fast blood flows.",
+    "sentence": "\u201cThe scientist used a stromuhr in the experiment.\u201d"
+   },
+   {
+    "word": "scherenschnitte",
+    "pos": "noun",
+    "def": "The art of cutting detailed designs out of paper.",
+    "sentence": "\u201cGrandma made a lace-like scherenschnitte for the window.\u201d"
+   },
+   {
+    "word": "Laodicean",
+    "pos": "adjective",
+    "def": "Lukewarm or indifferent, especially about religion or politics.",
+    "sentence": "\u201cHis Laodicean attitude toward the election surprised us.\u201d"
+   },
+   {
+    "word": "knaidel",
+    "pos": "noun",
+    "def": "A dumpling made from matzo meal, often served in soup.",
+    "sentence": "\u201cShe ladled a knaidel into each bowl of soup.\u201d"
+   },
+   {
+    "word": "feuilleton",
+    "pos": "noun",
+    "def": "A part of a newspaper with fiction, criticism, or light writing.",
+    "sentence": "\u201cHe read the feuilleton every Sunday morning.\u201d"
+   }
+  ]
+ }
+}

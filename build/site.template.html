@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pinewood Spelling Bee 2027 · Practice</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐝</text></svg>">
+<meta name="description" content="Practice site for Pinewood Spelling Bee participants: 680 words by grade, core and challenge lists, tie-breakers, and the rules for the day.">
+<style>
+/* Palette taken from the Pinewood word-list document */
+:root{
+  --ink:#161616;
+  --ink-soft:#2c2c2c;
+  --gold:#ffc93c;
+  --gold-deep:#f0b41f;
+  --sand:#e8c766;
+  --bronze:#7a4f00;
+  --paper:#ffffff;
+  --cream:#fffaf0;
+  --cream-deep:#fdf1d6;
+  --muted:#4a4a4a;
+  --line:#161616;
+  --good:#2f6b34;
+  --bad:#b23a1e;
+  --radius:16px;
+  --shadow:5px 5px 0 var(--gold);
+  --shadow-sm:3px 3px 0 var(--sand);
+  --sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--sans);
+  color:var(--ink);
+  background-color:var(--cream);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='96' viewBox='0 0 56 96'%3E%3Cpath d='M28 1 54 16v30L28 61 2 46V16z' fill='none' stroke='%23e8c766' stroke-opacity='.28'/%3E%3Cpath d='M2 46 28 61l26-15' fill='none' stroke='%23e8c766' stroke-opacity='.14'/%3E%3C/svg%3E");
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4{margin:0;line-height:1.05;letter-spacing:-.025em;font-weight:800}
+p{margin:0}
+.wrap{width:min(1180px,calc(100% - 40px));margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--gold);padding:12px 16px;z-index:100;font-weight:700}
+.skip-link:focus{left:12px;top:12px}
+:focus-visible{outline:3px solid var(--bronze);outline-offset:3px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:40;
+  background:rgba(255,250,240,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:2px solid var(--ink);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+.brand-mark{width:42px;height:42px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.1}
+.brand-text strong{font-size:1rem;letter-spacing:-.01em}
+.brand-text span{font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;color:var(--bronze);font-weight:700}
+.nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.nav a{
+  text-decoration:none;font-weight:650;font-size:.92rem;padding:10px 12px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center;
+}
+.nav a:hover{background:var(--cream-deep)}
+.nav a[aria-current="true"]{background:var(--gold);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.header-badge{
+  display:none;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em;
+  background:var(--ink);color:var(--gold);padding:8px 12px;border-radius:999px;
+}
+@media(min-width:860px){.header-badge{display:inline-flex}}
+
+/* ---------- buttons ---------- */
+.btn{
+  --bg:var(--paper);--fg:var(--ink);
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  min-height:46px;padding:12px 20px;border-radius:12px;border:1.5px solid var(--ink);
+  background:var(--bg);color:var(--fg);font-weight:750;font-size:.97rem;cursor:pointer;
+  text-decoration:none;box-shadow:var(--shadow-sm);transition:transform .12s ease,box-shadow .12s ease,background .12s ease;
+}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--sand)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--sand)}
+.btn--primary{--bg:var(--gold);box-shadow:var(--shadow)}
+.btn--primary:hover{box-shadow:6px 6px 0 var(--sand);background:var(--gold-deep)}
+.btn--dark{--bg:var(--ink);--fg:var(--paper);box-shadow:3px 3px 0 var(--sand)}
+.btn--ghost{--bg:transparent;box-shadow:none;border-color:rgba(22,22,22,.25)}
+.btn--ghost:hover{box-shadow:none;background:var(--cream-deep);transform:none;border-color:var(--ink)}
+.btn--sm{min-height:40px;padding:8px 14px;font-size:.87rem;border-radius:10px;box-shadow:none}
+.btn[disabled]{opacity:.42;cursor:not-allowed;transform:none;box-shadow:none}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* ---------- hero ---------- */
+.hero{padding:56px 0 40px;position:relative;overflow:hidden}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--gold);
+  font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.16em;
+  padding:8px 14px;border-radius:999px;margin-bottom:22px;
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.hero h1{font-size:clamp(2.5rem,6.4vw,4.7rem);max-width:15ch}
+.hero h1 .hl{
+  position:relative;display:inline-block;z-index:0;white-space:nowrap;
+}
+.hero h1 .hl::after{
+  content:"";position:absolute;left:-.06em;right:-.06em;bottom:.06em;height:.34em;
+  background:var(--gold);z-index:-1;border-radius:2px;
+}
+.hero-lede{font-size:clamp(1.02rem,1.5vw,1.16rem);color:var(--muted);max-width:56ch;margin-top:20px}
+.hero-lede strong{color:var(--ink)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:44px;max-width:640px}
+.stat{background:var(--paper);border:1.5px solid var(--ink);border-radius:14px;padding:16px 18px}
+.stat b{display:block;font-size:1.7rem;letter-spacing:-.04em}
+.stat span{font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;color:var(--bronze);font-weight:700}
+.hero-art{
+  position:absolute;right:-90px;top:38px;width:420px;opacity:.5;pointer-events:none;display:none;
+}
+@media(min-width:1000px){.hero-art{display:block}}
+@media(max-width:640px){
+  .hero{padding:36px 0 28px}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:10px}
+  .hero-stats .stat:last-child{grid-column:span 2}
+  .hero-actions .btn{flex:1 1 100%}
+}
+
+/* ---------- sections ---------- */
+section{scroll-margin-top:86px}
+.section{padding:56px 0}
+.section-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px;margin-bottom:28px}
+.section-head h2{font-size:clamp(1.7rem,3.4vw,2.5rem)}
+.kicker{
+  font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.16em;color:var(--bronze);
+  display:block;margin-bottom:10px;
+}
+.section-head p{color:var(--muted);max-width:52ch;margin-top:10px}
+
+/* ---------- grade cards ---------- */
+.grades{display:grid;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:14px}
+.grade-card{
+  position:relative;text-align:left;background:var(--paper);border:1.5px solid var(--ink);
+  border-radius:var(--radius);padding:18px 16px 16px;cursor:pointer;overflow:hidden;
+  transition:transform .14s ease,box-shadow .14s ease,background .14s ease;box-shadow:3px 3px 0 rgba(232,199,102,.55);
+}
+.grade-card:hover{transform:translateY(-3px);box-shadow:5px 6px 0 var(--sand)}
+.grade-card .grade-num{
+  font-size:2.5rem;font-weight:850;letter-spacing:-.06em;line-height:1;display:block;
+}
+.grade-card .grade-num span{font-size:1rem;font-weight:750;letter-spacing:-.01em;margin-left:4px}
+.grade-card .grade-name{font-size:.86rem;color:var(--muted);font-weight:600;margin-top:2px}
+.grade-card .grade-meta{font-size:.76rem;color:var(--bronze);font-weight:700;margin-top:12px;display:block}
+.grade-card .progress-track{margin-top:10px;height:6px;border-radius:99px;background:var(--cream-deep);overflow:hidden;border:1px solid rgba(22,22,22,.12)}
+.grade-card .progress-fill{height:100%;background:var(--gold);width:0%}
+.grade-card[aria-pressed="true"]{background:var(--gold);box-shadow:4px 4px 0 var(--ink)}
+.grade-card[aria-pressed="true"] .grade-name,
+.grade-card[aria-pressed="true"] .grade-meta{color:var(--ink)}
+.grade-card[aria-pressed="true"] .progress-track{background:rgba(255,255,255,.65)}
+.grade-card[aria-pressed="true"] .progress-fill{background:var(--ink)}
+.grade-card--all{grid-column:span 2}
+@media(min-width:760px){.grade-card--all{grid-column:span 1}}
+
+/* ---------- practice ---------- */
+.practice-shell{
+  background:var(--paper);border:2px solid var(--ink);border-radius:22px;overflow:hidden;
+  box-shadow:8px 8px 0 var(--sand);
+}
+.practice-top{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;
+  padding:14px 18px;background:var(--ink);color:var(--paper);
+}
+.practice-top .who{display:flex;align-items:center;gap:10px;font-weight:750;font-size:.92rem}
+.practice-top .who .swatch{width:12px;height:12px;border-radius:3px;background:var(--gold);flex:none}
+.practice-top .who small{display:block;font-weight:600;font-size:.74rem;color:#c9c9c9;letter-spacing:.04em}
+.set-tabs{display:flex;gap:6px;padding:4px;border-radius:12px;background:rgba(255,255,255,.09);flex-wrap:wrap}
+.set-tab{
+  border:0;background:transparent;color:#f2f2f2;font-weight:700;font-size:.82rem;
+  padding:9px 13px;border-radius:9px;cursor:pointer;min-height:38px;
+}
+.set-tab[aria-selected="true"]{background:var(--gold);color:var(--ink)}
+.set-tab:hover:not([aria-selected="true"]){background:rgba(255,255,255,.14)}
+
+.practice-body{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+@media(min-width:900px){.practice-body{grid-template-columns:minmax(0,1.35fr) minmax(0,.85fr)}}
+.practice-main{min-width:0;padding:26px 22px 24px;border-bottom:2px solid var(--ink)}
+@media(min-width:900px){.practice-main{border-bottom:0;border-right:2px solid var(--ink);padding:32px 30px 28px}}
+.practice-side{min-width:0;padding:24px 22px;background:var(--cream);display:flex;flex-direction:column;gap:18px}
+.progress-row{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:.8rem;font-weight:750;color:var(--bronze);text-transform:uppercase;letter-spacing:.09em}
+.progress-track{height:9px;border-radius:99px;background:var(--cream-deep);border:1.5px solid var(--ink);overflow:hidden;margin-top:8px}
+.progress-track .progress-fill{height:100%;background:var(--gold);width:0%;transition:width .3s ease}
+
+.prompt{margin-top:24px;display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.prompt-label{font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.13em;color:var(--muted)}
+.big-speak{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:12px 22px;
+  background:var(--gold);border:2px solid var(--ink);border-radius:14px;box-shadow:4px 4px 0 var(--ink);
+  font-weight:800;font-size:1.02rem;cursor:pointer;
+}
+.big-speak:hover{background:var(--gold-deep)}
+.big-speak svg{width:24px;height:24px}
+.big-speak[disabled]{opacity:.5;cursor:not-allowed;box-shadow:none}
+.no-speech-note{display:none;font-size:.8rem;color:var(--bronze);font-style:italic;max-width:38ch}
+.no-speech .no-speech-note{display:block}
+
+.hint-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{
+  display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:8px 13px;border-radius:99px;
+  border:1.5px solid rgba(22,22,22,.3);background:var(--paper);font-size:.85rem;font-weight:700;cursor:pointer;
+}
+.chip:hover{border-color:var(--ink);background:var(--cream-deep)}
+.chip[aria-expanded="true"],.chip.is-on{background:var(--ink);color:var(--gold);border-color:var(--ink)}
+.chip svg{width:15px;height:15px}
+
+.hint-box{
+  margin-top:16px;border:1.5px dashed var(--sand);background:var(--cream);border-radius:12px;
+  padding:14px 16px;font-size:.95rem;color:var(--ink-soft);display:none;
+}
+.hint-box.is-open{display:block;animation:fade .2s ease}
+.hint-box .hint-k{display:block;font-size:.68rem;text-transform:uppercase;letter-spacing:.14em;color:var(--bronze);font-weight:800;margin-bottom:3px}
+.hint-box em{color:var(--bronze);font-style:normal;font-weight:650}
+@keyframes fade{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}
+
+.answer-zone{margin-top:22px}
+.answer-label{display:block;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.13em;color:var(--muted);margin-bottom:7px}
+.answer-row{display:flex;gap:10px;flex-wrap:wrap}
+.answer-input{
+  flex:1 1 240px;min-width:0;font-size:clamp(1.3rem,3vw,1.85rem);font-weight:750;letter-spacing:.02em;
+  padding:13px 16px;border:2px solid var(--ink);border-radius:12px;background:var(--paper);
+  font-family:var(--sans);color:var(--ink);
+}
+.answer-input::placeholder{color:#a49b86;font-weight:500;letter-spacing:0;font-size:1rem}
+.answer-input:focus{outline:3px solid var(--gold);outline-offset:1px}
+.answer-input[readonly]{background:var(--cream-deep);color:var(--muted)}
+.answer-row .btn{flex:0 0 auto}
+.shake{animation:shake .3s ease}
+@keyframes shake{0%,100%{transform:none}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+
+.feedback{margin-top:18px;border-radius:14px;padding:16px 18px;border:2px solid var(--ink);display:none}
+.feedback.is-on{display:block;animation:fade .2s ease}
+.feedback.good{background:var(--gold)}
+.feedback.bad{background:#fdeee8}
+.feedback-head{display:flex;align-items:center;gap:10px;font-weight:850;font-size:1.05rem}
+.feedback-head svg{width:22px;height:22px;flex:none}
+.feedback.good .feedback-head{color:var(--ink)}
+.feedback.bad .feedback-head{color:var(--bad)}
+.feedback p{margin-top:6px;font-size:.93rem;color:var(--ink-soft)}
+.feedback .next-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.feedback .next-row .btn{box-shadow:none}
+.diff{margin-top:12px;display:flex;flex-direction:column;gap:6px}
+.diff-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.diff-row .diff-k{font-size:.66rem;text-transform:uppercase;letter-spacing:.12em;font-weight:800;color:var(--muted);width:64px;flex:none}
+.letters{display:flex;flex-wrap:wrap;gap:3px}
+.letter{
+  font-family:var(--mono);font-size:1.05rem;font-weight:700;padding:3px 6px;border-radius:5px;
+  background:rgba(255,255,255,.7);border:1px solid rgba(22,22,22,.14);min-width:1.6em;text-align:center;
+}
+.letter.wrong{background:#f7d2c6;border-color:#d99b86;text-decoration:line-through;text-decoration-thickness:2px}
+.letter.missing{background:var(--ink);color:var(--gold);border-color:var(--ink)}
+.letter.extra{background:#f7d2c6;border-color:#d99b86;text-decoration:line-through}
+
+.side-block{border-top:1.5px solid rgba(22,22,22,.14);padding-top:16px}
+.side-block:first-child{border-top:0;padding-top:0}
+.side-block h3{font-size:.78rem;text-transform:uppercase;letter-spacing:.13em;color:var(--bronze);margin-bottom:8px}
+.score-row{display:flex;gap:10px}
+.score-pill{flex:1;background:var(--paper);border:1.5px solid var(--ink);border-radius:12px;padding:10px 12px}
+.score-pill b{display:block;font-size:1.45rem;line-height:1.1;letter-spacing:-.03em}
+.score-pill span{font-size:.68rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:750}
+.side-note{font-size:.84rem;color:var(--muted)}
+.side-note strong{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:8px}
+.side-links .btn{width:100%;justify-content:flex-start}
+.tiny{font-size:.74rem;color:var(--bronze);line-height:1.5}
+
+/* completion */
+.complete{display:none;text-align:center;padding:10px 6px 14px}
+.complete.is-on{display:block;animation:fade .25s ease}
+.complete .burst{font-size:2.6rem;line-height:1}
+.complete h3{font-size:1.55rem;margin-top:8px}
+.complete p{color:var(--muted);margin-top:8px;font-size:.95rem;max-width:42ch;margin-inline:auto}
+.complete .next-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.unknown-flag{
+  margin-top:18px;display:flex;gap:12px;text-align:left;background:var(--cream);border:1.5px solid var(--ink);
+  border-left:6px solid var(--gold);border-radius:12px;padding:14px 16px;font-size:.88rem;color:var(--ink-soft);
+}
+.unknown-flag svg{width:20px;height:20px;flex:none;margin-top:2px}
+
+/* ---------- word lists ---------- */
+.list-toolbar{
+  display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-bottom:20px;
+  background:var(--paper);border:1.5px solid var(--ink);border-radius:14px;padding:14px 16px;
+}
+.field{display:flex;flex-direction:column;gap:5px}
+.field label{font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:var(--bronze)}
+.field select,.field input{
+  min-height:44px;border:1.5px solid var(--ink);border-radius:10px;background:var(--cream);
+  padding:10px 12px;font:inherit;font-size:.93rem;font-weight:650;color:var(--ink);
+}
+.field input{min-width:200px}
+.field--grow{flex:1 1 220px}
+.list-count{margin-left:auto;font-size:.82rem;color:var(--muted);font-weight:650;padding-bottom:12px}
+.word-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:14px}
+.word-card{
+  background:var(--paper);border:1.5px solid var(--ink);border-radius:14px;padding:16px 16px 14px;
+  display:flex;flex-direction:column;gap:8px;position:relative;
+}
+.word-card.is-mastered{background:#fffdf5;border-color:var(--sand)}
+.word-card.is-mastered::after{
+  content:"✓";position:absolute;top:10px;right:12px;width:24px;height:24px;border-radius:50%;
+  background:var(--gold);border:1.5px solid var(--ink);display:grid;place-items:center;font-size:.8rem;font-weight:900;
+}
+.word-card header{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;padding-right:26px}
+.word-card h3{font-size:1.22rem;letter-spacing:-.02em}
+.pos{
+  font-size:.66rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;
+  background:var(--cream-deep);border:1px solid var(--sand);border-radius:99px;padding:2px 8px;color:var(--bronze);
+}
+.word-card .definition{font-size:.9rem;color:var(--ink-soft)}
+.word-card .sentence{font-size:.87rem;color:var(--bronze);font-weight:600}
+.word-card .card-actions{margin-top:auto;display:flex;gap:8px;padding-top:4px}
+.word-card .card-actions .btn{min-height:36px;padding:6px 11px;font-size:.78rem;border-radius:8px;box-shadow:none}
+.empty-state{
+  text-align:center;padding:48px 20px;border:2px dashed var(--sand);border-radius:16px;color:var(--muted);
+}
+.empty-state strong{display:block;color:var(--ink);font-size:1.1rem;margin-bottom:4px}
+.more-row{display:flex;justify-content:center;margin-top:22px}
+
+/* ---------- rules ---------- */
+.rules-wrap{background:var(--paper);border:2px solid var(--ink);border-radius:22px;overflow:hidden;box-shadow:8px 8px 0 var(--gold)}
+.rules-head{background:var(--ink);color:var(--paper);padding:26px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.rules-head h2{font-size:clamp(1.6rem,3vw,2.2rem);color:var(--paper)}
+.rules-head p{color:#d6d6d6;margin-top:6px;font-size:.92rem;max-width:52ch}
+.rules-head .stamp{
+  border:2px solid var(--gold);color:var(--gold);border-radius:10px;padding:8px 14px;
+  font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;transform:rotate(-2deg);
+}
+.rules-body{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:820px){.rules-body{grid-template-columns:1fr 1fr}}
+.rule-col{padding:26px 24px;border-top:2px solid var(--ink)}
+@media(min-width:820px){
+  .rule-col{border-top:0}
+  .rule-col:first-child{border-right:2px solid var(--ink)}
+}
+.rule-col h3{font-size:1.05rem;text-transform:uppercase;letter-spacing:.1em;margin-bottom:16px;color:var(--ink)}
+.rule-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px;counter-reset:rule}
+.rule-list li{display:flex;gap:12px;align-items:flex-start;font-size:.96rem;color:var(--ink-soft)}
+.rule-list li .num{
+  flex:none;width:28px;height:28px;border-radius:8px;background:var(--gold);border:1.5px solid var(--ink);
+  display:grid;place-items:center;font-size:.82rem;font-weight:850;
+}
+.rule-list li strong{color:var(--ink)}
+.rule-foot{padding:22px 24px;border-top:2px solid var(--ink);background:var(--cream)}
+.unknown-callout{
+  display:grid;gap:14px;grid-template-columns:1fr;background:var(--ink);color:var(--paper);
+  border-radius:16px;padding:22px 22px 22px;border:2px solid var(--ink);
+  box-shadow:inset 6px 0 0 var(--gold);
+}
+@media(min-width:760px){.unknown-callout{grid-template-columns:1.6fr .9fr;align-items:center;padding:24px 26px}}
+.unknown-callout h3{font-size:1.3rem;color:var(--gold);letter-spacing:-.02em}
+.unknown-callout p{color:#e6e6e6;font-size:.93rem;margin-top:8px;max-width:60ch}
+.unknown-callout .badge{
+  justify-self:start;background:var(--gold);color:var(--ink);border-radius:12px;padding:12px 16px;
+  font-weight:800;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;text-align:center;line-height:1.35;
+}
+.rounds{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+@media(min-width:760px){.rounds{grid-template-columns:repeat(3,1fr)}}
+.round{
+  border:1.5px solid var(--ink);border-radius:14px;padding:16px;background:var(--paper);
+  display:flex;flex-direction:column;gap:6px;position:relative;
+}
+.round .round-k{font-size:.68rem;font-weight:850;letter-spacing:.14em;text-transform:uppercase;color:var(--bronze)}
+.round h4{font-size:1.02rem}
+.round p{font-size:.85rem;color:var(--muted)}
+.round .tag{
+  margin-top:6px;align-self:flex-start;font-size:.68rem;font-weight:800;letter-spacing:.06em;
+  background:var(--cream-deep);color:var(--bronze);border-radius:99px;padding:4px 9px;text-transform:uppercase;
+}
+.round--gold{background:var(--gold)}
+.round--gold .round-k,.round--gold p{color:var(--ink)}
+.round--gold .tag{background:rgba(255,255,255,.7);color:var(--ink)}
+.pair-note{
+  margin-top:20px;display:flex;gap:12px;align-items:flex-start;font-size:.9rem;color:var(--muted);
+  background:var(--cream);border:1.5px dashed var(--sand);border-radius:12px;padding:14px 16px;
+}
+.pair-note strong{color:var(--ink)}
+.pair-note svg{width:18px;height:18px;flex:none;margin-top:3px}
+
+/* ---------- footer ---------- */
+.site-footer{border-top:2px solid var(--ink);background:var(--ink);color:#dcdcdc;padding:34px 0;margin-top:20px}
+.footer-inner{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.footer-inner strong{color:var(--paper);font-size:1rem;letter-spacing:-.01em}
+.footer-inner p{font-size:.83rem;max-width:56ch}
+.footer-inner .footer-mark{display:flex;align-items:center;gap:10px}
+.footer-inner .footer-mark svg{width:30px;height:30px}
+.footer-links{display:flex;gap:16px;font-size:.83rem}
+.footer-links a{color:var(--gold);text-decoration:none;font-weight:650}
+.footer-links a:hover{text-decoration:underline}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+}
+
+/* long words must never overflow their container */
+.word-card{min-width:0}
+.word-card h3,.word-card p,.hint-box em,.feedback-head,.answer-input,.pair-note div{overflow-wrap:anywhere}
+.grade-card{min-width:0}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#practice">Skip to practice</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Pinewood Spelling Bee home">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M24 3 42 13v20L24 43 6 33V13z" fill="#ffc93c" stroke="#161616" stroke-width="2.4" stroke-linejoin="round"/>
+        <path d="M15 20c3.2-1.4 5.4-1.4 9 0 3.6 1.4 5.8 1.4 9 0" fill="none" stroke="#161616" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M15 27c3.2-1.4 5.4-1.4 9 0 3.6 1.4 5.8 1.4 9 0" fill="none" stroke="#161616" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-text">
+        <strong>Pinewood Spelling Bee</strong>
+        <span>Practice room · 2027</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#grades">Grades</a>
+      <a href="#practice">Practice</a>
+      <a href="#word-lists">Word lists</a>
+      <a href="#rules">Rules</a>
+      <span class="header-badge">680 words</span>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow"><span class="dot"></span>School Spelling Bee · Grades 1–6</p>
+      <h1>Ready to spell, <span class="hl">Pinewood?</span></h1>
+      <p class="hero-lede">
+        Every word from this year’s official lists, sorted by grade — <strong>80 core words</strong>,
+        <strong>30 challenge words</strong> and <strong>20 tie-breakers</strong> per speller level.
+        Hear the word, read the clue, and type your answer. Your progress stays on this device.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn--primary" href="#practice">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg>
+          Start practising
+        </a>
+        <a class="btn" href="#rules">Read the rules</a>
+        <a class="btn btn--ghost" href="#word-lists">Browse all 680 words</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>680</b><span>Words to master</span></div>
+        <div class="stat"><b>6</b><span>Grade lists</span></div>
+        <div class="stat"><b>20</b><span>Tie-breakers</span></div>
+      </div>
+    </div>
+    <svg class="hero-art" viewBox="0 0 420 420" aria-hidden="true">
+      <circle cx="210" cy="210" r="196" fill="none" stroke="#e8c766" stroke-width="2" stroke-dasharray="6 8"/>
+      <path d="M210 46 354 129v166L210 378 66 295V129z" fill="none" stroke="#161616" stroke-width="3"/>
+      <path d="M210 92 316 153v118L210 332 104 271V153z" fill="#ffc93c" stroke="#161616" stroke-width="3"/>
+      <path d="M150 205c18-8 30-8 50 0 20 8 32 8 50 0M150 245c18-8 30-8 50 0 20 8 32 8 50 0" fill="none" stroke="#161616" stroke-width="4" stroke-linecap="round"/>
+      <text x="210" y="300" text-anchor="middle" font-family="Segoe UI, Arial" font-size="22" font-weight="800" letter-spacing="4" fill="#161616">SPELL</text>
+    </svg>
+  </section>
+
+  <section class="section" id="grades">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Step one</span>
+          <h2>Pick your grade</h2>
+          <p>Each grade has its own core list and challenge list. Choose a grade to load it into the practice desk — you can switch any time.</p>
+        </div>
+      </div>
+      <div class="grades" id="grade-cards" role="group" aria-label="Choose a grade"></div>
+    </div>
+  </section>
+
+  <section class="section" id="practice">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Step two</span>
+          <h2>The practice desk</h2>
+          <p>A word is read aloud, with its part of speech, definition and an example sentence — exactly as the pronouncer will offer them at the bee.</p>
+        </div>
+      </div>
+
+      <div class="practice-shell">
+        <div class="practice-top">
+          <div class="who">
+            <span class="swatch" aria-hidden="true"></span>
+            <span>
+              <span id="desk-grade">Grade 1</span> · <span id="desk-set">Core words</span>
+              <small id="desk-sub">80 words on this list</small>
+            </span>
+          </div>
+          <div class="set-tabs" role="tablist" aria-label="Word lists">
+            <button class="set-tab" role="tab" data-set="core" aria-selected="true">Core</button>
+            <button class="set-tab" role="tab" data-set="challenge" aria-selected="false">Challenge</button>
+            <button class="set-tab" role="tab" data-set="impossible" aria-selected="false">Tie-breakers</button>
+          </div>
+        </div>
+
+        <div class="practice-body">
+          <div class="practice-main">
+            <div class="progress-row">
+              <span id="word-counter">Word 1 of 80</span>
+              <span id="mastered-label">0 mastered</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-label="Progress through this list" aria-valuemin="0" aria-valuemax="80" aria-valuenow="0" id="progressbar">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+
+            <div id="practice-card">
+              <div class="prompt">
+                <button class="big-speak" id="speak-btn" type="button">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" stroke-linecap="round"/></svg>
+                  Hear the word
+                </button>
+                <span class="prompt-label">Listen, then spell it below</span>
+              </div>
+              <p class="no-speech-note" id="no-speech-note">This browser can’t read words aloud. Use “Definition” and “Sentence” for clues, or open the site in Chrome, Edge or Safari.</p>
+
+              <div class="hint-row">
+                <button class="chip" type="button" id="hint-def" aria-expanded="false">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h7a3 3 0 0 1 3 3v11a3 3 0 0 0-3-3H4zM20 5h-3a3 3 0 0 0-3 3v11a3 3 0 0 1 3-3h3z" stroke-linejoin="round"/></svg>
+                  Definition
+                </button>
+                <button class="chip" type="button" id="hint-sentence" aria-expanded="false">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.3 8.9 8.9 0 0 1-3.5-.7L3 21l1.9-4.6a8.3 8.3 0 1 1 16.1-4.9z" stroke-linejoin="round"/></svg>
+                  Sentence
+                </button>
+                <button class="chip" type="button" id="hint-pos">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h13" stroke-linecap="round"/></svg>
+                  Part of speech
+                </button>
+                <button class="chip" type="button" id="hint-reveal">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.6"/></svg>
+                  Show word
+                </button>
+                <button class="chip" type="button" id="hint-slow">Slow read</button>
+              </div>
+
+              <div class="hint-box" id="hint-box" role="status" aria-live="polite"></div>
+
+              <div class="answer-zone" id="answer-zone">
+                <label class="answer-label" for="answer">Your spelling</label>
+                <div class="answer-row">
+                  <input class="answer-input" id="answer" type="text" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" placeholder="Type the word…" aria-describedby="feedback">
+                  <button class="btn btn--primary" id="check-btn" type="button">Check</button>
+                </div>
+              </div>
+
+              <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+            </div>
+
+            <div class="complete" id="complete">
+              <div class="burst" aria-hidden="true">🐝</div>
+              <h3 id="complete-title">List complete!</h3>
+              <p id="complete-text"></p>
+              <div class="next-row">
+                <button class="btn btn--primary" id="again-btn" type="button">Shuffle &amp; go again</button>
+                <button class="btn" id="next-list-btn" type="button">Try the challenge list</button>
+              </div>
+              <div class="unknown-flag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 2.5 20h19z" stroke-linejoin="round"/><path d="M12 9v5M12 17.2v.1" stroke-linecap="round"/></svg>
+                <div>
+                  <strong>What happens when the list runs out?</strong>
+                  At the bee, spellers who finish the known words must spell <em>unknown words</em> — words that are not on any list and that nobody can study in advance. The judges keep going until one speller is left standing.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="practice-side" aria-label="Session details">
+            <div class="side-block">
+              <h3>This session</h3>
+              <div class="score-row">
+                <div class="score-pill"><b id="stat-correct">0</b><span>Correct</span></div>
+                <div class="score-pill"><b id="stat-tried">0</b><span>Tried</span></div>
+                <div class="score-pill"><b id="stat-streak">0</b><span>Streak</span></div>
+              </div>
+            </div>
+            <div class="side-block">
+              <h3>Words mastered</h3>
+              <p class="side-note" id="mastery-note">Nothing yet — hear a word and spell it correctly to mark it mastered.</p>
+            </div>
+            <div class="side-block">
+              <h3>Desk controls</h3>
+              <div class="side-links">
+                <button class="btn btn--sm" id="shuffle-btn" type="button">Shuffle this list</button>
+                <button class="btn btn--sm" id="random-btn" type="button">Jump to a random word</button>
+                <button class="btn btn--sm" id="skip-btn" type="button">Skip this word</button>
+                <button class="btn btn--sm" id="reset-btn" type="button">Reset mastered words</button>
+              </div>
+            </div>
+            <div class="side-block">
+              <h3>Reminder</h3>
+              <p class="tiny">Say the word, spell it, then say it again. You can ask for the definition or a sentence, and letters cannot be changed once spoken.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="word-lists">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Step three</span>
+          <h2>Study the lists</h2>
+          <p>Read through every word with its part of speech, meaning and example sentence. Tap “Practise” on a card to load that exact word into the desk.</p>
+        </div>
+      </div>
+      <div class="list-toolbar">
+        <div class="field">
+          <label for="list-grade">Grade</label>
+          <select id="list-grade"></select>
+        </div>
+        <div class="field">
+          <label for="list-set">List</label>
+          <select id="list-set">
+            <option value="all">All lists</option>
+            <option value="core">Core words</option>
+            <option value="challenge">Challenge words</option>
+            <option value="impossible">Tie-breakers</option>
+          </select>
+        </div>
+        <div class="field field--grow">
+          <label for="list-search">Search</label>
+          <input id="list-search" type="search" placeholder="Search a word or meaning…" autocomplete="off">
+        </div>
+        <span class="list-count" id="list-count"></span>
+      </div>
+      <div class="word-grid" id="word-grid"></div>
+      <div class="more-row" id="more-row" hidden><button class="btn" id="more-btn" type="button">Show more words</button></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <strong>No words match that search</strong>
+        Try a shorter word, or pick another grade or list.
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="rules">
+    <div class="wrap">
+      <div class="rules-wrap">
+        <div class="rules-head">
+          <div>
+            <span class="kicker" style="color:var(--gold)">Before the bell</span>
+            <h2>The rules of the bee</h2>
+            <p>These are the rules printed in the Pinewood word-list booklet. Read them once at home, and once more on the day.</p>
+          </div>
+          <span class="stamp">Official · 2027</span>
+        </div>
+
+        <div class="rules-body">
+          <div class="rule-col">
+            <h3>For the speller</h3>
+            <ol class="rule-list">
+              <li><span class="num">1</span><span><strong>Listen carefully</strong> to the word the pronouncer reads.</span></li>
+              <li><span class="num">2</span><span><strong>Ask for help if you need it.</strong> You may ask for the definition or a sentence that uses the word.</span></li>
+              <li><span class="num">3</span><span><strong>Say the word, spell it, then say it again</strong> to show you have finished.</span></li>
+              <li><span class="num">4</span><span><strong>Take your time.</strong> You cannot change letters once they have been said.</span></li>
+            </ol>
+          </div>
+          <div class="rule-col">
+            <h3>Suggested rounds</h3>
+            <ol class="rule-list">
+              <li><span class="num">1</span><span><strong>Core words</strong>, in any order — every speller starts here.</span></li>
+              <li><span class="num">2</span><span><strong>Unknown words</strong> for the last spellers standing, once the core list is used up.</span></li>
+              <li><span class="num">3</span><span><strong>Challenge words</strong> if there is still a tie.</span></li>
+              <li><span class="num">4</span><span><strong>Tie-breakers</strong> — the 20 “impossible” words — only as a last resort.</span></li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="rule-foot">
+          <div class="unknown-callout">
+            <div>
+              <h3>When the known words run out, unknown words begin</h3>
+              <p>
+                Every speller starts on the words they can study. But the bee does not stop at the end of a list:
+                if the known words finish — or if the last spellers are still tied — the pronouncer moves on to
+                <strong style="color:#fff">unknown words</strong>. Nobody sees these in advance, and they are not on any grade list.
+                Spell them the same way: listen closely, ask for the definition or a sentence if you need it, then take your time.
+              </p>
+            </div>
+            <span class="badge">Known list →<br>Unknown words<br>→ Challenge</span>
+          </div>
+
+          <div class="rounds">
+            <div class="round round--gold">
+              <span class="round-k">Round one</span>
+              <h4>Core words</h4>
+              <p>80 words per grade, in any order. This is the warm-up every participant should know cold.</p>
+              <span class="tag">All spellers</span>
+            </div>
+            <div class="round">
+              <span class="round-k">Round two</span>
+              <h4>Unknown words</h4>
+              <p>Used for the last spellers standing. Unseen words, read aloud like any other — no list, no warning.</p>
+              <span class="tag">Last spellers</span>
+            </div>
+            <div class="round">
+              <span class="round-k">Round three</span>
+              <h4>Challenge &amp; tie-breakers</h4>
+              <p>30 challenge words per grade, then the 20 “impossible” words if the tie still stands.</p>
+              <span class="tag">If still tied</span>
+            </div>
+          </div>
+
+          <div class="pair-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.4 10.8 15 16 9.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><strong>Both spellings count.</strong> American and British spellings are accepted — for example <em>favorite</em> or <em>favourite</em>, <em>neighbor</em> or <em>neighbour</em>. This practice site accepts both too.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-mark">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 42 13v20L24 43 6 33V13z" fill="#ffc93c" stroke="#ffc93c" stroke-width="2.4" stroke-linejoin="round"/><path d="M15 20c3.2-1.4 5.4-1.4 9 0 3.6 1.4 5.8 1.4 9 0M15 27c3.2-1.4 5.4-1.4 9 0 3.6 1.4 5.8 1.4 9 0" fill="none" stroke="#161616" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <div>
+        <strong>Pinewood Spelling Bee</strong>
+        <p>Practice room built from the official 2027 word lists — 680 words across grades 1–6.</p>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="#practice">Practice</a>
+      <a href="#word-lists">Word lists</a>
+      <a href="#rules">Rules</a>
+    </div>
+  </div>
+</footer>
+
+
+</body>
+</html>
