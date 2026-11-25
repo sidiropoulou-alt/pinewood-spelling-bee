@@ -2,6 +2,7 @@
   "use strict";
 
   const WORDS = __WORDS_JSON__;
+  const AUDIO = __AUDIO_JSON__;
 
   // Accepted American/British spellings for words that appear on the lists.
   const VARIANTS = {
@@ -124,16 +125,35 @@
   }
 
   /* ---------- speech ----------
-     Each word has a recorded clip (audio/<slug>.mp3): the shared page runs in a
-     frame that blocks the browser speech engine, so recordings come first and
-     speech synthesis is only the backup. */
-  const audioEl = new Audio();
-  audioEl.preload = "auto";
-  let preloadEl = null;
+     Each list ships as one recorded sprite (audio/gN-set.mp3) with a start time
+     per word in AUDIO: the shared page runs in a frame that blocks the browser
+     speech engine, so recordings come first and speech synthesis is a backup. */
+  const AUDIO_BASE = "audio/";
+  const AudioCtor = window.AudioContext || window.webkitAudioContext;
+  const buffers = {};
+  let ctx = null;
+  let activeSource = null;
   let silentMode = false;
 
-  function audioUrl(word) {
-    return "audio/" + word.toLowerCase().replace(/[^a-z0-9]/g, "") + ".mp3";
+  function clipContext() {
+    if (!AudioCtor) return null;
+    if (!ctx) ctx = new AudioCtor();
+    return ctx;
+  }
+
+  // One fetch per list; the decoded buffer is kept for every word on it.
+  function bufferFor(chunk) {
+    if (!buffers[chunk]) {
+      buffers[chunk] = fetch(AUDIO_BASE + chunk + ".mp3")
+        .then((res) => {
+          if (!res.ok) throw new Error("audio " + res.status);
+          return res.arrayBuffer();
+        })
+        .then((data) => new Promise((resolve, reject) => {
+          clipContext().decodeAudioData(data, resolve, reject);
+        }));
+    }
+    return buffers[chunk];
   }
 
   function enterSilentMode() {
@@ -156,30 +176,38 @@
     synth.speak(u);
   }
 
+  function stopAudio() {
+    if (!activeSource) return;
+    try { activeSource.stop(); } catch (err) { /* already stopped */ }
+    activeSource = null;
+  }
+
+  function playClip(word, slow) {
+    const clip = AUDIO[word];
+    const c = clipContext();
+    if (!clip || !c) return false;
+    if (c.state === "suspended") c.resume();
+    const speechRate = slow ? 0.6 : 0.9;
+    bufferFor(clip[0]).then((buf) => {
+      stopAudio();
+      const src = c.createBufferSource();
+      src.buffer = buf;
+      src.playbackRate.value = slow ? 0.62 : 0.95;
+      src.connect(c.destination);
+      src.onended = () => { if (activeSource === src) activeSource = null; };
+      activeSource = src;
+      src.start(0, clip[1], Math.max(0.1, clip[2] - 0.02));
+    }, () => speechSay(word, speechRate));
+    return true;
+  }
+
   function speak(text, rate) {
-    const slow = !!rate && rate < 0.7;
-    let fell = false;
-    const fallback = () => {
-      if (fell) return;
-      fell = true;
-      speechSay(text, slow ? 0.6 : 0.9);
-    };
-    audioEl.pause();
-    audioEl.onerror = fallback;
-    audioEl.src = audioUrl(text);
-    // Setting src resets the rate, so apply it afterwards.
-    audioEl.defaultPlaybackRate = slow ? 0.62 : 0.95;
-    audioEl.playbackRate = audioEl.defaultPlaybackRate;
-    audioEl.preservesPitch = true;
-    const played = audioEl.play();
-    if (played && played.catch) played.catch(fallback);
+    if (!playClip(text, !!rate && rate < 0.7)) speechSay(text, rate < 0.7 ? 0.6 : 0.9);
   }
 
   function preloadNext(word) {
-    if (!word) return;
-    preloadEl = new Audio();
-    preloadEl.preload = "auto";
-    preloadEl.src = audioUrl(word);
+    const clip = word && AUDIO[word];
+    if (clip && clipContext()) bufferFor(clip[0]).catch(() => {});
   }
 
   /* ---------- grade cards ---------- */

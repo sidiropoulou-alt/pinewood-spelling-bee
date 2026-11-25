@@ -4,10 +4,12 @@ root = pathlib.Path(__file__).resolve().parent.parent
 data = json.loads((root / "build/words.json").read_text())
 tpl = (root / "build/site.template.html").read_text()
 app = (root / "build/app.js").read_text()
+audio = json.loads((root / "build/audio-index.json").read_text())
 
 if "__WORDS_JSON__" not in app:
     raise SystemExit("app.js is missing the __WORDS_JSON__ placeholder")
 app = app.replace("__WORDS_JSON__", json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+app = app.replace("__AUDIO_JSON__", json.dumps(audio, ensure_ascii=False, separators=(",", ":")))
 if "__WORDS_JSON__" in tpl:
     tpl = tpl.replace("__WORDS_JSON__", "{}")
 
@@ -27,3 +29,6 @@ for g in "123456":
     assert len(data[g]["core"]) == 80 and len(data[g]["challenge"]) == 30, g
 assert len(data["all"]["impossible"]) == 3
 print("structure: 6 grades x (80 core + 30 challenge) + 3 tie-breakers OK")
+missing_audio = [w["word"] for sets in data.values() for ws in sets.values() for w in ws if w["word"] not in audio]
+clips = sorted({v[0] for v in audio.values()})
+print("audio: %d clips for %d sprites, missing: %s" % (len(audio), len(clips), missing_audio or "none"))
