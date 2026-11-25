@@ -77,7 +77,6 @@
 
   const store = loadStore();
   const synth = window.speechSynthesis;
-  const canSpeak = !!(synth && window.SpeechSynthesisUtterance);
 
   function loadStore() {
     try {
@@ -124,21 +123,63 @@
     return a;
   }
 
-  /* ---------- speech ---------- */
-  function speak(text, rate) {
-    if (!canSpeak) return;
-    synth.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.rate = rate || 0.85;
-    u.pitch = 1;
-    u.lang = "en-US";
-    synth.speak(u);
+  /* ---------- speech ----------
+     Each word has a recorded clip (audio/<slug>.mp3): the shared page runs in a
+     frame that blocks the browser speech engine, so recordings come first and
+     speech synthesis is only the backup. */
+  const audioEl = new Audio();
+  audioEl.preload = "auto";
+  let preloadEl = null;
+  let silentMode = false;
+
+  function audioUrl(word) {
+    return "audio/" + word.toLowerCase().replace(/[^a-z0-9]/g, "") + ".mp3";
   }
-  if (!canSpeak) {
+
+  function enterSilentMode() {
+    if (silentMode) return;
+    silentMode = true;
     document.body.classList.add("no-speech");
     [els.speakBtn, els.hintSlow].forEach((b) => { if (b) b.disabled = true; });
     const label = document.querySelector(".prompt-label");
     if (label) label.textContent = "Read the clue, then spell it below";
+    if (state.current) showSilentClues(state.current);
+  }
+
+  function speechSay(text, rate) {
+    if (!(synth && window.SpeechSynthesisUtterance)) { enterSilentMode(); return; }
+    synth.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.rate = rate;
+    u.pitch = 1;
+    u.lang = "en-US";
+    synth.speak(u);
+  }
+
+  function speak(text, rate) {
+    const slow = !!rate && rate < 0.7;
+    let fell = false;
+    const fallback = () => {
+      if (fell) return;
+      fell = true;
+      speechSay(text, slow ? 0.6 : 0.9);
+    };
+    audioEl.pause();
+    audioEl.onerror = fallback;
+    audioEl.src = audioUrl(text);
+    // Setting src resets the rate, so apply it afterwards.
+    audioEl.defaultPlaybackRate = slow ? 0.62 : 0.95;
+    audioEl.playbackRate = audioEl.defaultPlaybackRate;
+    audioEl.preservesPitch = true;
+    const played = audioEl.play();
+    if (played && played.catch) played.catch(fallback);
+  }
+
+  function preloadNext(word) {
+    if (!word) return;
+    preloadEl = new Audio();
+    preloadEl.preload = "auto";
+    preloadEl.src = audioUrl(word);
   }
 
   /* ---------- grade cards ---------- */
@@ -181,7 +222,7 @@
     tie.dataset.grade = "all";
     tie.setAttribute("aria-pressed", "false");
     tie.innerHTML =
-      '<span class="grade-num">20<span>words</span></span>' +
+      '<span class="grade-num">' + wordsFor("all", "impossible").length + "<span>words</span></span>" +
       '<span class="grade-name">Tie-breakers · all grades</span>' +
       '<span class="grade-meta">The “impossible” list</span>';
     frag.appendChild(tie);
@@ -266,7 +307,7 @@
     updateProgress();
     els.answer.value = "";
     els.answer.readOnly = false;
-    if (!canSpeak) showSilentClues(state.current);
+    preloadNext(state.queue[state.idx + 1] && state.queue[state.idx + 1].word);
     els.checkBtn.disabled = false;
     updateSessionUI();
   }

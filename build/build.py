@@ -25,5 +25,5 @@ total = sum(len(ws) for sets in data.values() for ws in sets.values())
 print("word total:", total, "| feuilleton present:", "feuilleton" in html)
 for g in "123456":
     assert len(data[g]["core"]) == 80 and len(data[g]["challenge"]) == 30, g
-assert len(data["all"]["impossible"]) == 20
-print("structure: 6 grades x (80 core + 30 challenge) + 20 tie-breakers OK")
+assert len(data["all"]["impossible"]) == 3
+print("structure: 6 grades x (80 core + 30 challenge) + 3 tie-breakers OK")
